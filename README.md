@@ -1,5 +1,7 @@
 # Raj Public School
 
+Copyright © 2026 Raj Public School. All rights reserved.
+
 The official Raj Public School website, built as a responsive single-page application with six hash-routed sections: Home, About, Teachers, Events, Admission, and Contact.
 
 **Live website:** https://shahidbhati8233-alt.github.io/raj-public-school/

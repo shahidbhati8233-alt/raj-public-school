@@ -7,6 +7,11 @@ import {defineConfig} from 'vite';
 export default defineConfig(() => {
   return {
     base: process.env.GITHUB_ACTIONS === 'true' ? '/raj-public-school/' : '/',
+    build: {
+      sourcemap: false,
+      minify: 'oxc' as const,
+      cssMinify: 'esbuild' as const,
+    },
     plugins: [
       react(),
       tailwindcss(),

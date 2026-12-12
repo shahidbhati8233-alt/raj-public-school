@@ -16,6 +16,9 @@ pnpm-debug.log*
 *.swo
 *.bak
 .env*
+*.env
+*.env.*
+.envrc
 !.env.example
 .vscode/
 .idea/
