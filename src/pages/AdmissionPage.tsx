@@ -114,8 +114,8 @@ export function AdmissionPage({ onNavigate }: AdmissionPageProps) {
       <section className="relative bg-primary text-on-primary overflow-hidden">
         <div className="md:hidden relative h-60 w-full">
           <SafeImage
-            src={IMAGES.admissionHeroParents}
-            alt="Cheerful Indian school students with their parents at Raj Public School campus"
+            src={IMAGES.schoolBuilding}
+            alt="Raj Public School building"
             loading="eager"
             className="w-full h-full object-cover object-center"
           />
@@ -123,8 +123,8 @@ export function AdmissionPage({ onNavigate }: AdmissionPageProps) {
         </div>
         <div className="hidden md:block absolute inset-0">
           <SafeImage
-            src={IMAGES.admissionHeroParents}
-            alt="Cheerful Indian school students with their parents at Raj Public School campus"
+            src={IMAGES.schoolBuilding}
+            alt="Raj Public School building"
             loading="eager"
             className="w-full h-full object-cover object-right"
           />
