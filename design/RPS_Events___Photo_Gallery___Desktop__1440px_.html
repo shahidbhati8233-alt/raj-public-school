@@ -1,0 +1,796 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events &amp; Photo Gallery — RPS | Raj Public School</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="eaf060b851ece29c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-forest-teal': '#092F30',
+        'fresh-lime-green': '#ADF078',
+        'warm-cream': '#F5F5EB',
+        'dark-teal': '#102D2B',
+        'primary': '#092F30',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#113637',
+        'on-primary-container': '#C5E9EA',
+        'accent': '#ADF078',
+        'on-accent': '#092F30',
+        'accent-soft': '#CFFFA7',
+        'surface': '#FFFFFF',
+        'on-surface': '#102D2B',
+        'surface-warm': '#F5F5EB',
+        'on-surface-warm': '#102D2B',
+        'surface-container-low': '#F1F1E7',
+        'surface-container': '#E3E3D9',
+        'on-surface-variant': '#414848',
+        'outline': '#717878',
+        'outline-variant': '#C1C8C8',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'headline-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-sm': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+    }
+    .hero-scrim {
+      background: linear-gradient(90deg, #092F30 0%, #092F30 42%, rgba(9, 47, 48, 0.85) 62%, rgba(9, 47, 48, 0.25) 100%);
+    }
+    .bento-scrim {
+      background: linear-gradient(180deg, rgba(9, 47, 48, 0) 45%, rgba(9, 47, 48, 0.88) 100%);
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-surface text-on-surface font-body antialiased overflow-x-hidden">
+
+  <!-- Top Announcement Bar -->
+  <div class="bg-accent text-on-accent border-b border-primary/10">
+    <div class="max-w-[1200px] mx-auto px-gutter-lg py-gutter-sm flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-xl">
+        <span class="inline-flex items-center gap-gutter-sm font-label text-label-md" data-design-text-token="label-md">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">campaign</span>
+          Admissions Open 2027–28
+        </span>
+        <a href="mailto:admissions@rajpublicschool.edu.in" class="inline-flex items-center gap-gutter-sm font-label text-label-md hover:underline" data-design-text-token="label-md">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">mail</span>
+          admissions@rajpublicschool.edu.in
+        </a>
+      </div>
+      <div class="flex items-center gap-gutter-md">
+        <span class="font-label text-label-md" data-design-text-token="label-md">Follow Us —</span>
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#facebook" aria-label="Facebook" class="inline-flex items-center justify-center w-7 h-7 rounded-full text-on-accent hover:bg-primary/10 transition-colors duration-state-change">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"></path></svg>
+          </a>
+          <a href="#instagram" aria-label="Instagram" class="inline-flex items-center justify-center w-7 h-7 rounded-full text-on-accent hover:bg-primary/10 transition-colors duration-state-change">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"></path></svg>
+          </a>
+          <a href="#youtube" aria-label="YouTube" class="inline-flex items-center justify-center w-7 h-7 rounded-full text-on-accent hover:bg-primary/10 transition-colors duration-state-change">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.58 7.19c-.23-.86-.91-1.54-1.77-1.77C18.25 5 12 5 12 5s-6.25 0-7.81.42c-.86.23-1.54.91-1.77 1.77C2 8.75 2 12 2 12s0 3.25.42 4.81c.23.86.91 1.54 1.77 1.77C5.75 19 12 19 12 19s6.25 0 7.81-.42c.86-.23 1.54-.91 1.77-1.77C22 15.25 22 12 22 12s0-3.25-.42-4.81zM10 15V9l5.2 3-5.2 3z"></path></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Main Navigation Header (Shell Parity) -->
+  <header class="sticky top-0 z-40 bg-primary text-on-primary border-b border-on-primary/10">
+    <div class="max-w-[1200px] mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-lg">
+      <a href="index.html" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-sm">
+        <div class="w-10 h-10 rounded-full bg-accent text-on-accent flex items-center justify-center shrink-0" aria-hidden="true">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3L4 7v5c0 5.25 3.4 9.74 8 11 4.6-1.26 8-5.75 8-11V7l-8-4z"></path>
+            <path d="M9 12l2 2 4-4"></path>
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md text-on-primary leading-none" data-design-text-token="title-md">Raj Public School</span>
+          <span class="font-label text-label-sm text-accent tracking-wider uppercase" data-design-text-token="label-sm">RPS • Campus</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation" class="flex items-center gap-gutter-xl">
+        <a href="index.html" class="font-label text-label-lg text-on-primary/90 hover:text-accent transition-colors duration-state-change" data-design-text-token="label-lg">Home</a>
+        <a href="about.html" class="font-label text-label-lg text-on-primary/90 hover:text-accent transition-colors duration-state-change" data-design-text-token="label-lg">About Us</a>
+        <a href="teachers.html" class="font-label text-label-lg text-on-primary/90 hover:text-accent transition-colors duration-state-change" data-design-text-token="label-lg">Teachers</a>
+        <a href="events.html" aria-current="page" class="font-label text-label-lg text-accent transition-colors duration-state-change" data-design-text-token="label-lg">Events</a>
+        <a href="admission.html" class="font-label text-label-lg text-on-primary/90 hover:text-accent transition-colors duration-state-change" data-design-text-token="label-lg">Admission</a>
+        <a href="contact.html" class="font-label text-label-lg text-on-primary/90 hover:text-accent transition-colors duration-state-change" data-design-text-token="label-lg">Contact</a>
+      </nav>
+
+      <a href="admission.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center gap-gutter-sm bg-accent text-on-accent font-label text-label-lg pl-gutter-lg pr-gutter-sm py-gutter-sm rounded-full transition-colors duration-state-change ease-state-change hover:bg-accent-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-on-primary">
+        <span data-design-text-token="label-lg">Apply Now</span>
+        <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary text-on-primary" aria-hidden="true">
+          <span class="material-symbols-outlined text-body-md">keyboard_double_arrow_right</span>
+        </span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Events Page Hero (~420px tall) -->
+    <section class="relative bg-primary text-on-primary overflow-hidden">
+      <div class="absolute inset-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBYcCZ4DcWelVbUTiSHUk4KdC7NNBglSYbSzLAHpY8kNvkDy9P7xVmMXnFl4hvC6PHYLqEhSjT63C1Z7y2Aors4dmIGS3lUcIj-JcbF6hMVF31NQVGFDd5S4KvN-BkHTTJKXD_qEbOSUzBUkgTSTFxt0QZAWCR9ey69gdIE2IuKHCBYzZT04maLV6e49U2lnEFQdvrm4_QdtxcERsss2SQrQN74UlE120hRCaqOQR9zSpDmTmzhIs3uy_Dw1XvZMg" alt="Indian school students celebrating a cultural event at Raj Public School" class="w-full h-full object-cover object-right" data-stitch-original-src="7dff28cbc35d395d===../../images/event_hero_celebration.jpg">
+        <div class="absolute inset-0 hero-scrim"></div>
+      </div>
+
+      <div class="relative max-w-[1200px] mx-auto px-gutter-lg min-h-[420px] py-section-sm flex items-center">
+        <div class="max-w-2xl flex flex-col items-start gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <nav aria-label="Breadcrumb" class="inline-flex items-center gap-gutter-sm bg-primary-container border border-on-primary/20 px-gutter-md py-gutter-xs rounded-full">
+              <a href="index.html" class="font-label text-label-sm text-on-primary-container hover:text-accent" data-design-text-token="label-sm">Home</a>
+              <span class="font-label text-label-sm text-on-primary-container" aria-hidden="true">/</span>
+              <span class="font-label text-label-sm text-accent" data-design-text-token="label-sm">Events</span>
+            </nav>
+            <span class="font-label text-label-md text-on-primary-container" data-design-text-token="label-md">Life at RPS</span>
+          </div>
+
+          <h1 class="font-display text-display-lg text-on-primary text-balance" data-design-text-token="display-lg">
+            Beyond Classrooms. <span class="text-accent">Creating Memories.</span>
+          </h1>
+
+          <p class="font-body text-body-lg text-on-primary-container max-w-xl text-pretty" data-design-text-token="body-lg">
+            Explore the moments, celebrations, achievements, and experiences that make life at Raj Public School truly special.
+          </p>
+
+          <a href="#event-directory" class="inline-flex items-center gap-gutter-sm bg-accent text-on-accent font-label text-label-lg pl-gutter-lg pr-gutter-sm py-gutter-sm rounded-full hover:bg-accent-soft transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Explore Events</span>
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary text-on-primary" aria-hidden="true">
+              <span class="material-symbols-outlined text-body-md">keyboard_double_arrow_right</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Event -->
+    <section class="bg-surface-warm text-on-surface py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg">
+        <div class="flex flex-col gap-gutter-sm mb-section-sm max-w-2xl">
+          <div class="inline-flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">auto_awesome</span>
+            <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Event Spotlight • Illustrative Sample</span>
+          </div>
+          <h2 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+            Celebrating talent, creativity and togetherness.
+          </h2>
+        </div>
+
+        <article class="relative bg-surface rounded-lg overflow-hidden border border-outline-variant/40 grid grid-cols-12 items-stretch">
+          <div class="col-span-6 relative">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrACPQ2GvMUCz9R7NFFc6_7EqYlg1zOQh0Wyq4Ykn_YV9ckjH-3-1jwaAmeNPEAZnCw2MUtRYxowUUau6Vrr5SeP8BBUKY605NBX90TLjyqwTiOTpw_-WQJxb4cZINEPh1M5KFnWhZx2oqxWNGbxaJbtBdAAH1Eck7EkJTqEGVQR2LRTY5Hqucgr1xFzmAnPLlaohY5LvxPqSHlm7o5Aq2Cl4Q_aYorV8HfFu5xGSF4fKhE7OO33alAIW40" alt="Annual Day Celebration sample event" class="w-full h-full min-h-[360px] object-cover" data-stitch-original-src="bc7e358be3b92637===../../images/event_annual_day.jpg">
+            <span class="absolute top-4 left-4 bg-accent text-on-accent font-label text-label-sm px-gutter-md py-gutter-xs rounded-full" data-design-text-token="label-sm">Featured Sample Event</span>
+          </div>
+          <div class="col-span-6 p-gutter-xl flex flex-col justify-between gap-gutter-lg relative">
+            <svg class="absolute -right-10 -bottom-10 w-44 h-44 text-accent/25 pointer-events-none" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+              <circle cx="100" cy="100" r="80" stroke="currentColor" stroke-width="2"></circle>
+            </svg>
+            <div class="flex flex-col gap-gutter-md relative">
+              <div class="flex items-center gap-gutter-md">
+                <span class="bg-surface-warm text-on-surface font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full" data-design-text-token="label-sm">Celebrations</span>
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Sample Date Placeholder</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Annual Day Celebration</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                An evening of music, theatre, classical and folk dance, and student recognition bringing parents, teachers, and learners together on stage.
+              </p>
+              <div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-xs text-on-surface-variant">
+                <span class="inline-flex items-center gap-gutter-xs font-label text-label-md">
+                  <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">calendar_today</span>
+                  Sample Academic Calendar
+                </span>
+                <span class="inline-flex items-center gap-gutter-xs font-label text-label-md">
+                  <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">location_on</span>
+                  School Auditorium (Placeholder)
+                </span>
+              </div>
+            </div>
+
+            <button type="button" id="featured-explore-btn" class="self-start inline-flex items-center gap-gutter-sm bg-accent text-on-accent font-label text-label-lg pl-gutter-lg pr-gutter-sm py-gutter-sm rounded-full hover:bg-accent-soft transition-colors duration-state-change relative">
+              <span data-design-text-token="label-lg">Explore Event</span>
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary text-on-primary" aria-hidden="true">
+                <span class="material-symbols-outlined text-body-md">keyboard_double_arrow_right</span>
+              </span>
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Upcoming Events -->
+    <section class="bg-surface text-on-surface py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg">
+        <div class="flex items-end justify-between gap-gutter-xl mb-section-sm">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="inline-flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">calendar_month</span>
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Mark Your Calendar • Sample Schedule</span>
+            </div>
+            <h2 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              Exciting moments ahead.
+            </h2>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <!-- Card 1: White -->
+          <article class="bg-surface rounded-lg p-gutter-lg border border-outline-variant/50 flex items-center justify-between gap-gutter-xl">
+            <div class="flex items-center gap-gutter-xl">
+              <div class="w-24 h-24 rounded-lg bg-surface-warm flex flex-col items-center justify-center shrink-0">
+                <span class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">TBD</span>
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Sample Date</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="bg-accent text-on-accent font-label text-label-sm px-gutter-sm py-0.5 rounded-full" data-design-text-token="label-sm">Sports</span>
+                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Time &amp; Venue Placeholder</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Annual Sports Meet</h3>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Track events, team relays, and march-past celebrating student fitness and teamwork.</p>
+              </div>
+            </div>
+            <button type="button" data-event-index="1" class="open-event-btn shrink-0 inline-flex items-center gap-gutter-sm bg-surface-warm text-on-surface font-label text-label-md pl-gutter-md pr-gutter-sm py-gutter-sm rounded-full hover:bg-surface-container">
+              <span data-design-text-token="label-md">View Details</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+            </button>
+          </article>
+
+          <!-- Card 2: Warm Cream -->
+          <article class="bg-surface-warm rounded-lg p-gutter-lg border border-outline-variant/40 flex items-center justify-between gap-gutter-xl">
+            <div class="flex items-center gap-gutter-xl">
+              <div class="w-24 h-24 rounded-lg bg-surface flex flex-col items-center justify-center shrink-0">
+                <span class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">TBD</span>
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Sample Date</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="bg-primary text-on-primary font-label text-label-sm px-gutter-sm py-0.5 rounded-full" data-design-text-token="label-sm">Academic</span>
+                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Time &amp; Venue Placeholder</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Science Exhibition</h3>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Student-built working models, environmental displays, and hands-on demonstrations.</p>
+              </div>
+            </div>
+            <button type="button" data-event-index="3" class="open-event-btn shrink-0 inline-flex items-center gap-gutter-sm bg-surface text-on-surface font-label text-label-md pl-gutter-md pr-gutter-sm py-gutter-sm rounded-full hover:bg-surface-container-low">
+              <span data-design-text-token="label-md">View Details</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+            </button>
+          </article>
+
+          <!-- Card 3: Lime Green -->
+          <article class="bg-accent text-on-accent rounded-lg p-gutter-lg flex items-center justify-between gap-gutter-xl">
+            <div class="flex items-center gap-gutter-xl">
+              <div class="w-24 h-24 rounded-lg bg-primary text-on-primary flex flex-col items-center justify-center shrink-0">
+                <span class="font-headline text-title-lg text-accent" data-design-text-token="title-lg">TBD</span>
+                <span class="font-label text-label-sm text-on-primary-container" data-design-text-token="label-sm">Sample Date</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="bg-primary text-on-primary font-label text-label-sm px-gutter-sm py-0.5 rounded-full" data-design-text-token="label-sm">Cultural</span>
+                  <span class="font-label text-label-sm text-on-accent/85" data-design-text-token="label-sm">Time &amp; Venue Placeholder</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-on-accent" data-design-text-token="title-lg">Cultural Celebration</h3>
+                <p class="font-body text-body-sm text-on-accent/90" data-design-text-token="body-sm">Traditional music, regional folk performances, and heritage showcases by students.</p>
+              </div>
+            </div>
+            <button type="button" data-event-index="7" class="open-event-btn shrink-0 inline-flex items-center gap-gutter-sm bg-primary text-on-primary font-label text-label-md pl-gutter-md pr-gutter-sm py-gutter-sm rounded-full hover:bg-primary-container">
+              <span data-design-text-token="label-md">View Details</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- All School Events Directory -->
+    <section id="event-directory" class="bg-surface-warm text-on-surface py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg">
+        <div class="flex items-end justify-between gap-gutter-xl mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="inline-flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">event_note</span>
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Explore School Life • Sample Events</span>
+            </div>
+            <h2 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              Every experience tells a story.
+            </h2>
+          </div>
+
+          <div class="relative w-72">
+            <span class="material-symbols-outlined text-title-md text-on-surface-variant absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+            <input id="event-search" type="search" placeholder="Search events..." aria-label="Search events" class="w-full bg-surface border border-outline-variant/50 rounded-full pl-10 pr-gutter-md py-gutter-sm font-body text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-2 focus:ring-primary">
+          </div>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div id="event-filters" class="flex flex-wrap items-center gap-gutter-sm pb-gutter-xl mb-gutter-xl border-b border-outline-variant/40" role="tablist" aria-label="Filter events by category">
+          <button type="button" data-filter="All" class="event-filter-btn bg-accent text-on-accent font-label text-label-md px-gutter-md py-gutter-sm rounded-full">All Events</button>
+          <button type="button" data-filter="Academic" class="event-filter-btn bg-surface text-on-surface font-label text-label-md px-gutter-md py-gutter-sm rounded-full hover:bg-surface-container-low">Academic</button>
+          <button type="button" data-filter="Sports" class="event-filter-btn bg-surface text-on-surface font-label text-label-md px-gutter-md py-gutter-sm rounded-full hover:bg-surface-container-low">Sports</button>
+          <button type="button" data-filter="Cultural" class="event-filter-btn bg-surface text-on-surface font-label text-label-md px-gutter-md py-gutter-sm rounded-full hover:bg-surface-container-low">Cultural</button>
+          <button type="button" data-filter="Celebrations" class="event-filter-btn bg-surface text-on-surface font-label text-label-md px-gutter-md py-gutter-sm rounded-full hover:bg-surface-container-low">Celebrations</button>
+          <button type="button" data-filter="Competitions" class="event-filter-btn bg-surface text-on-surface font-label text-label-md px-gutter-md py-gutter-sm rounded-full hover:bg-surface-container-low">Competitions</button>
+          <button type="button" data-filter="Workshops" class="event-filter-btn bg-surface text-on-surface font-label text-label-md px-gutter-md py-gutter-sm rounded-full hover:bg-surface-container-low">Workshops</button>
+        </div>
+
+        <!-- 3-Column Event Card Grid (9 Illustrative Sample Cards) -->
+        <div id="events-grid" class="grid grid-cols-3 gap-gutter-lg items-stretch"></div>
+        <div id="events-empty" class="hidden bg-surface rounded-lg p-gutter-xl text-center border border-outline-variant/40">
+          <p class="font-headline text-title-lg text-on-surface">No matching sample events found.</p>
+          <p class="font-body text-body-sm text-on-surface-variant">Try selecting another category or clearing your search.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- School Photo Gallery (Asymmetric Bento Grid) -->
+    <section class="bg-surface text-on-surface py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg">
+        <div class="flex items-end justify-between gap-gutter-xl mb-section-sm">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="inline-flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">photo_library</span>
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Captured Moments • Sample Gallery</span>
+            </div>
+            <h2 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              Memories that last a lifetime.
+            </h2>
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant max-w-md" data-design-text-token="body-md">
+            A glimpse into the vibrant experiences, creativity, learning, and celebrations at Raj Public School.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-12 gap-gutter-md">
+          <button type="button" data-gallery-index="0" class="gallery-item col-span-7 row-span-2 relative rounded-lg overflow-hidden min-h-[380px] group text-left">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrACPQ2GvMUCz9R7NFFc6_7EqYlg1zOQh0Wyq4Ykn_YV9ckjH-3-1jwaAmeNPEAZnCw2MUtRYxowUUau6Vrr5SeP8BBUKY605NBX90TLjyqwTiOTpw_-WQJxb4cZINEPh1M5KFnWhZx2oqxWNGbxaJbtBdAAH1Eck7EkJTqEGVQR2LRTY5Hqucgr1xFzmAnPLlaohY5LvxPqSHlm7o5Aq2Cl4Q_aYorV8HfFu5xGSF4fKhE7OO33alAIW40" alt="School Celebrations" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="bc7e358be3b92637===../../images/event_annual_day.jpg">
+            <div class="absolute inset-0 bento-scrim"></div>
+            <span class="absolute bottom-4 left-4 bg-accent text-on-accent font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full">School Celebrations</span>
+          </button>
+
+          <button type="button" data-gallery-index="1" class="gallery-item col-span-5 relative rounded-lg overflow-hidden h-44 group text-left">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDSEyMI2-krkhpv7pCnBQ91joBv3HLLc3zDMTcd44kYR2JRW1iqXmbnh7SsDDHV4-MIoZD-sIs9IwpQh_dSr1B3a6ORrD6n5Ira6PESgN7nXMGdLV7faK3-BgMGgfIoNG6k54_9ddKqYXeQP8mX36R64RuA1h8nF3qa5l6XHjFD-Lc5TV9nnQfUA_HJkuxtgELom3woL1QiQ1KrQc4XAZxQJnYVe5stENjgLx-B1v4ac9RNr1JIAQu9kkSTPAThfn5w1w" alt="Classroom Activities" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="bbdb2c79ebfc0d49===../../images/about_classroom_learning.jpg">
+            <div class="absolute inset-0 bento-scrim"></div>
+            <span class="absolute bottom-3 left-3 bg-surface text-on-surface font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full">Classroom Activities</span>
+          </button>
+
+          <button type="button" data-gallery-index="2" class="gallery-item col-span-5 relative rounded-lg overflow-hidden h-44 group text-left">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBbJlDGQjwBTYnRlg4arrprJyHyOo42LL8eMDu-Aa97PJ6RLXrUUsUr9PDl59MJHdum2dZTtWYUs053Ai8uN6ytCoMkFFnlyrfbDun11EbE9486_UnHuDgsmu52u2hm3wcYI6UdeNwnB2s86JZ5iaKVqgkIeCB9AVqybiLDh6eHO51yaNJXi9Df5j3WXl0ylFYOxV7swetnAyKpHhKZTanOP2tUXyFsD9CVGZ_O0G7IAymyTNZQGBDpTug" alt="Sports Competitions" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="2e99cec4e5ddb80a===../../images/event_sports_day.jpg">
+            <div class="absolute inset-0 bento-scrim"></div>
+            <span class="absolute bottom-3 left-3 bg-surface text-on-surface font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full">Sports Competitions</span>
+          </button>
+
+          <button type="button" data-gallery-index="3" class="gallery-item col-span-4 relative rounded-lg overflow-hidden h-56 group text-left">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAuskgbgL31r1hZ-mvk4xpF-HMHL2Qc1v-du1XvYxU69cGLC3F_KXPLo695iezVuACqEebtWa_3iZ7ih7FNuXzsdT5diKk_eLljE538E_M_WXgnEP7P5UzQRumkn58mwuulSw7c-lVz_w4HgXIv-ZAw_V32eVQ0beUAkTZQyNrZR7nNPX_8yzYP7av8PpTxH-_W_icpNolOWvvcUVj60AkHGoFzo-KCt4yBAv7AdN-Pp2toMjD6kMC0" alt="Cultural Performances" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="328eae45644d0129===../../images/event_cultural.jpg">
+            <div class="absolute inset-0 bento-scrim"></div>
+            <span class="absolute bottom-3 left-3 bg-surface text-on-surface font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full">Cultural Performances</span>
+          </button>
+
+          <button type="button" data-gallery-index="4" class="gallery-item col-span-4 relative rounded-lg overflow-hidden h-56 group text-left">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCIyawJJQrFaF59V0ECFOoflC-K64l5cep4pmT3lT1bc0e2QhTteU6tmfsYJd6B7_oN6tFS2UrXLjihTvzePveADerqRKK_QRmVOv1TeROww4oIl8ntMf4IvU4gXFxs3_Xfv-Md5irErCZMvEAfKsALAyVq3SK_cNC9bC6mDJFquOKPCGY1H5mCHOBM4BnS1fWmM0OyWE_qj3nOhgYV42iNywyJ9h3ikyfB6gzf_80a1OmoHeqjatj0pTr34Bywqg" alt="Art and Creativity" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="a1d64e15be5d9765===../../images/event_art_competition.jpg">
+            <div class="absolute inset-0 bento-scrim"></div>
+            <span class="absolute bottom-3 left-3 bg-surface text-on-surface font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full">Art &amp; Creativity</span>
+          </button>
+
+          <button type="button" data-gallery-index="5" class="gallery-item col-span-4 relative rounded-lg overflow-hidden h-56 group text-left">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBjRl1e4Q_NNpztDuFdnqC_9_Vt5q8uhhyX4Myv7N8yj0-mFK6sGVdN5u0NYRb59sUDNmaei1fF6i7SeIdWk_RbyXFcBy2wmJ-a2PAEVZUN8dgM0Po4eEXdxLY9nzcrdQhbQ2Ke5UZ-MlUoYuyJKOXtJcBIyi49ImfhJREEf2l97qEB6HjAn-h_twoz62K3SNLTVPwPrNXIQJGA4OSDsQgBQiBDheCTjHdCFKJ0IVyy06Zl6wn9ClN3wWllmC8Xh7Xryg" alt="Science Exhibitions" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="f1a55ee6f5806102===../../images/event_science_exhibition.jpg">
+            <div class="absolute inset-0 bento-scrim"></div>
+            <span class="absolute bottom-3 left-3 bg-surface text-on-surface font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full">Science Exhibitions</span>
+          </button>
+
+          <button type="button" data-gallery-index="6" class="gallery-item col-span-6 relative rounded-lg overflow-hidden h-56 group text-left">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCN8R4gU-zOK_9_HG1_1bOnUZR34M_RPL6ja2RR9qCtLgz9yCFh50tzpbJF2QZlisUmUylmTA_V13wcXub85LR8k2GrLvrRsGcBQli1-NwwlbwvhtFl7oBUXpwthCudwVJPUSQ5xJq4DtWAiu1WzOfDCOmzk8_pQaHv-GisLTZLN3nTKR3w1YU1Tc3-WY-4UxjQ4J_bt6NOKMrRHVjp8omWCgPodjOGPAyzD4SwjPjqkkVgS-d0_01J" alt="Group Activities" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="66473fdd5414dc10===../../images/about_activity.jpg">
+            <div class="absolute inset-0 bento-scrim"></div>
+            <span class="absolute bottom-3 left-3 bg-surface text-on-surface font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full">Group Activities</span>
+          </button>
+
+          <button type="button" data-gallery-index="7" class="gallery-item col-span-6 relative rounded-lg overflow-hidden h-56 group text-left">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCiHCRs8_5zJjEV0hCiIqiSS6M7NmPkZTH5LoBFQ-axtyAESBy6KiPRvLCDifDhd8HGA9A5KSMxIOPN8Po7eTo2Dx4MjtrUnKSqtCOtXqscXqFCUsW1vyBCoP21Kk9-vF4GU4dNGmCJr3EpdJAy_0NuCHi5UxdD0jXZz6DWTQrHXae7aaxGmYfGw2gOsckkaRce-xY17vGjXvCqaQ2a3g3IJ1tI9_TqKn4ZO_6U_CsLSGsFC51jW4_Kz1FbRy63" alt="Award Ceremonies" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="80f7cf7462207f9d===../../images/event_award_ceremony.jpg">
+            <div class="absolute inset-0 bento-scrim"></div>
+            <span class="absolute bottom-3 left-3 bg-surface text-on-surface font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full">Award Ceremonies</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- School Life Highlight Section -->
+    <section class="bg-primary text-on-primary py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg grid grid-cols-12 gap-gutter-xl items-center">
+        <div class="col-span-6 rounded-lg overflow-hidden border border-on-primary/15">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA8CwtK5msljP_BUWMdzAM-_t-mQcyILiesBsp2fcpe_ooGt3oRqxn6X2V3VutbX4b696KaQRlmoe1TcwTBLR9KRDC4_RUeQvAghP7Z1SeTAL_RZ2n7REkzvNWAdMPjL767s7Q9haVO3iiBa11Om85okhE_hKbTMLuMKj1FJxK4izBgGpWe7Ewtuf_qlvjYnk2w0LMLGR1PWbr6haVAYlCZ-_HSYQnVa-jX1OVAORBa38bfHSZ1PbKOOA" alt="Students participating in sports and activities" class="w-full h-[400px] object-cover" data-stitch-original-src="7cb41561874a9016===../../images/facility_sports.jpg">
+        </div>
+        <div class="col-span-6 flex flex-col items-start gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-accent" data-design-text-token="label-md">Learning Beyond Books</span>
+            <h2 class="font-headline text-headline-lg text-on-primary text-balance" data-design-text-token="headline-lg">
+              Discover. Participate. Grow.
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-md w-full">
+            <div class="bg-primary-container rounded-lg p-gutter-md flex items-center gap-gutter-sm border border-on-primary/10">
+              <span class="material-symbols-outlined text-title-lg text-accent" aria-hidden="true">palette</span>
+              <span class="font-headline text-title-md text-on-primary" data-design-text-token="title-md">Creativity &amp; Expression</span>
+            </div>
+            <div class="bg-primary-container rounded-lg p-gutter-md flex items-center gap-gutter-sm border border-on-primary/10">
+              <span class="material-symbols-outlined text-title-lg text-accent" aria-hidden="true">groups</span>
+              <span class="font-headline text-title-md text-on-primary" data-design-text-token="title-md">Teamwork &amp; Leadership</span>
+            </div>
+            <div class="bg-primary-container rounded-lg p-gutter-md flex items-center gap-gutter-sm border border-on-primary/10">
+              <span class="material-symbols-outlined text-title-lg text-accent" aria-hidden="true">directions_run</span>
+              <span class="font-headline text-title-md text-on-primary" data-design-text-token="title-md">Sports &amp; Wellness</span>
+            </div>
+            <div class="bg-primary-container rounded-lg p-gutter-md flex items-center gap-gutter-sm border border-on-primary/10">
+              <span class="material-symbols-outlined text-title-lg text-accent" aria-hidden="true">celebration</span>
+              <span class="font-headline text-title-md text-on-primary" data-design-text-token="title-md">Cultural Awareness</span>
+            </div>
+          </div>
+
+          <a href="about.html" class="inline-flex items-center gap-gutter-sm bg-accent text-on-accent font-label text-label-lg pl-gutter-lg pr-gutter-sm py-gutter-sm rounded-full hover:bg-accent-soft transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Explore Our School</span>
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary text-on-primary" aria-hidden="true">
+              <span class="material-symbols-outlined text-body-md">keyboard_double_arrow_right</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Admission Call to Action (Lime-Green Banner) -->
+    <section class="bg-accent text-on-accent py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg flex items-center justify-between gap-gutter-xl">
+        <div class="max-w-xl flex flex-col gap-gutter-sm">
+          <h2 class="font-headline text-headline-lg text-on-accent text-balance" data-design-text-token="headline-lg">
+            Be part of something extraordinary.
+          </h2>
+          <p class="font-body text-body-lg text-on-accent/90 text-pretty" data-design-text-token="body-lg">
+            Give your child opportunities to learn, explore, participate, and build meaningful memories.
+          </p>
+        </div>
+        <div class="flex items-center gap-gutter-md shrink-0">
+          <a href="admission.html" class="inline-flex items-center gap-gutter-sm bg-primary text-on-primary font-label text-label-lg pl-gutter-lg pr-gutter-sm py-gutter-sm rounded-full hover:bg-primary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Apply for Admission</span>
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-accent text-on-accent" aria-hidden="true">
+              <span class="material-symbols-outlined text-body-md">keyboard_double_arrow_right</span>
+            </span>
+          </a>
+
+          <a href="https://wa.me/919876543210?text=Hello%20Raj%20Public%20School%2C%20I%20would%20like%20to%20enquire%20about%20admissions." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm bg-surface text-on-surface font-label text-label-lg px-gutter-lg py-gutter-md rounded-full hover:bg-surface-warm transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-lg">Enquire on WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Deep Forest Teal Footer (Exact Match to Homepage) -->
+  <footer class="bg-primary text-on-primary border-t border-on-primary/15 pt-section-lg pb-gutter-xl">
+    <div class="max-w-[1200px] mx-auto px-gutter-lg">
+      <div class="grid grid-cols-12 gap-gutter-xl pb-section-sm">
+        <div class="col-span-4 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-10 h-10 rounded-full bg-accent text-on-accent flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3L4 7v5c0 5.25 3.4 9.74 8 11 4.6-1.26 8-5.75 8-11V7l-8-4z"></path>
+                <path d="M9 12l2 2 4-4"></path>
+              </svg>
+            </div>
+            <span class="font-headline text-title-lg text-on-primary" data-design-text-token="title-lg">Raj Public School</span>
+          </div>
+          <p class="font-body text-body-sm text-on-primary-container max-w-xs" data-design-text-token="body-sm">
+            Inspiring young minds through quality education, strong values, and holistic student development.
+          </p>
+        </div>
+
+        <div class="col-span-2 flex flex-col gap-gutter-sm">
+          <h3 class="font-headline text-title-md text-on-primary mb-gutter-xs" data-design-text-token="title-md">School</h3>
+          <a href="index.html" class="font-body text-body-sm text-on-primary-container hover:text-accent" data-design-text-token="body-sm">Home</a>
+          <a href="about.html" class="font-body text-body-sm text-on-primary-container hover:text-accent" data-design-text-token="body-sm">About Us</a>
+          <a href="teachers.html" class="font-body text-body-sm text-on-primary-container hover:text-accent" data-design-text-token="body-sm">Teachers</a>
+          <a href="events.html" class="font-body text-body-sm text-accent" data-design-text-token="body-sm">Events</a>
+        </div>
+
+        <div class="col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-headline text-title-md text-on-primary mb-gutter-xs" data-design-text-token="title-md">Admissions</h3>
+          <a href="admission.html" class="font-body text-body-sm text-on-primary-container hover:text-accent" data-design-text-token="body-sm">Admission</a>
+          <a href="contact.html" class="font-body text-body-sm text-on-primary-container hover:text-accent" data-design-text-token="body-sm">Contact</a>
+          <a href="https://wa.me/919876543210?text=Hello%20Raj%20Public%20School%2C%20I%20would%20like%20to%20enquire%20about%20admissions." target="_blank" rel="noopener noreferrer" class="font-body text-body-sm text-accent hover:underline" data-design-text-token="body-sm">WhatsApp Enquiry</a>
+        </div>
+
+        <div class="col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-headline text-title-md text-on-primary mb-gutter-xs" data-design-text-token="title-md">Contact Info</h3>
+          <p class="font-body text-body-sm text-on-primary-container" data-design-text-token="body-sm">Campus Road, Sector 14, City — Pin Code (Address Placeholder)</p>
+          <p class="font-body text-body-sm text-on-primary-container tabular-nums" data-design-text-token="body-sm">+91 98765 43210</p>
+          <a href="mailto:admissions@rajpublicschool.edu.in" class="font-body text-body-sm text-on-primary-container hover:text-accent" data-design-text-token="body-sm">admissions@rajpublicschool.edu.in</a>
+          <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+            <a href="#facebook" aria-label="Facebook" class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center hover:bg-accent hover:text-on-accent transition-colors duration-state-change">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"></path></svg>
+            </a>
+            <a href="#instagram" aria-label="Instagram" class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center hover:bg-accent hover:text-on-accent transition-colors duration-state-change">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"></path></svg>
+            </a>
+            <a href="#youtube" aria-label="YouTube" class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center hover:bg-accent hover:text-on-accent transition-colors duration-state-change">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.58 7.19c-.23-.86-.91-1.54-1.77-1.77C18.25 5 12 5 12 5s-6.25 0-7.81.42c-.86.23-1.54.91-1.77 1.77C2 8.75 2 12 2 12s0 3.25.42 4.81c.23.86.91 1.54 1.77 1.77C5.75 19 12 19 12 19s6.25 0 7.81-.42c.86-.23 1.54-.91 1.77-1.77C22 15.25 22 12 22 12s0-3.25-.42-4.81zM10 15V9l5.2 3-5.2 3z"></path></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="border-t border-on-primary/15 pt-gutter-lg flex items-center justify-between">
+        <p class="font-body text-body-sm text-on-primary-container" data-design-text-token="body-sm">© 2026 Raj Public School (RPS). All rights reserved.</p>
+        <p class="font-body text-body-sm text-on-primary-container" data-design-text-token="body-sm">Education • Excellence • Values</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Event Details Modal -->
+  <div id="event-modal" role="dialog" aria-modal="true" aria-labelledby="event-modal-title" class="hidden fixed inset-0 z-50 bg-primary/75 items-center justify-center p-gutter-lg">
+    <div class="bg-surface text-on-surface rounded-lg max-w-2xl w-full overflow-hidden border border-outline-variant/40 flex flex-col">
+      <div class="relative h-64 w-full">
+        <img id="event-modal-img" src alt class="w-full h-full object-cover">
+        <button id="event-modal-close" type="button" aria-label="Close event modal" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-surface text-on-surface flex items-center justify-center hover:bg-surface-warm">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="p-gutter-xl flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span id="event-modal-cat" class="bg-accent text-on-accent font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full"></span>
+          <span id="event-modal-meta" class="font-label text-label-sm text-on-surface-variant"></span>
+        </div>
+        <h3 id="event-modal-title" class="font-headline text-headline-sm text-on-surface"></h3>
+        <p id="event-modal-desc" class="font-body text-body-md text-on-surface-variant"></p>
+        <div class="grid grid-cols-2 gap-gutter-md pt-gutter-xs">
+          <img id="event-modal-extra1" src alt="Event highlight" class="w-full h-28 object-cover rounded">
+          <img id="event-modal-extra2" src alt="Event highlight" class="w-full h-28 object-cover rounded">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Gallery Lightbox -->
+  <div id="gallery-lightbox" role="dialog" aria-modal="true" aria-label="Photo gallery lightbox" class="hidden fixed inset-0 z-50 bg-primary/95 text-on-primary flex-col items-center justify-center p-gutter-xl">
+    <div class="max-w-4xl w-full flex items-center justify-between mb-gutter-md">
+      <span id="lightbox-counter" class="font-label text-label-md text-accent tabular-nums">1 / 8</span>
+      <button id="lightbox-close" type="button" aria-label="Close lightbox" class="w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center hover:bg-accent hover:text-on-accent">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+      </button>
+    </div>
+    <div class="max-w-4xl w-full relative flex items-center justify-center gap-gutter-md">
+      <button id="lightbox-prev" type="button" aria-label="Previous photo" class="w-11 h-11 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0 hover:bg-accent hover:text-on-accent">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+      </button>
+      <img id="lightbox-img" src alt class="max-h-[70vh] w-full object-contain rounded-lg">
+      <button id="lightbox-next" type="button" aria-label="Next photo" class="w-11 h-11 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0 hover:bg-accent hover:text-on-accent">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+      </button>
+    </div>
+    <p id="lightbox-caption" class="font-headline text-title-md text-on-primary mt-gutter-md text-center"></p>
+  </div>
+
+  <script data-stitch-original-script="bc7e358be3b92637===../../images/event_annual_day.jpg|||328eae45644d0129===../../images/event_cultural.jpg|||80f7cf7462207f9d===../../images/event_award_ceremony.jpg|||2e99cec4e5ddb80a===../../images/event_sports_day.jpg|||7cb41561874a9016===../../images/facility_sports.jpg|||500e921ccfa44f92===../../images/hero_campus_students.jpg|||39cf5a0600437773===../../images/event_independence_day.jpg|||328eae45644d0129===../../images/event_cultural.jpg|||500e921ccfa44f92===../../images/hero_campus_students.jpg|||f1a55ee6f5806102===../../images/event_science_exhibition.jpg|||66473fdd5414dc10===../../images/about_activity.jpg|||bbdb2c79ebfc0d49===../../images/about_classroom_learning.jpg|||39cf5a0600437773===../../images/event_independence_day.jpg|||bc7e358be3b92637===../../images/event_annual_day.jpg|||328eae45644d0129===../../images/event_cultural.jpg|||a1d64e15be5d9765===../../images/event_art_competition.jpg|||66473fdd5414dc10===../../images/about_activity.jpg|||328eae45644d0129===../../images/event_cultural.jpg|||457a7837ac980578===../../images/event_workshop.jpg|||bbdb2c79ebfc0d49===../../images/about_classroom_learning.jpg|||2b5749ec25c2ef7f===../../images/facility_computer.jpg|||328eae45644d0129===../../images/event_cultural.jpg|||bc7e358be3b92637===../../images/event_annual_day.jpg|||7dff28cbc35d395d===../../images/event_hero_celebration.jpg|||80f7cf7462207f9d===../../images/event_award_ceremony.jpg|||bc7e358be3b92637===../../images/event_annual_day.jpg|||bbdb2c79ebfc0d49===../../images/about_classroom_learning.jpg|||bc7e358be3b92637===../../images/event_annual_day.jpg|||bbdb2c79ebfc0d49===../../images/about_classroom_learning.jpg|||2e99cec4e5ddb80a===../../images/event_sports_day.jpg|||328eae45644d0129===../../images/event_cultural.jpg|||a1d64e15be5d9765===../../images/event_art_competition.jpg|||f1a55ee6f5806102===../../images/event_science_exhibition.jpg|||66473fdd5414dc10===../../images/about_activity.jpg|||80f7cf7462207f9d===../../images/event_award_ceremony.jpg">
+    (function () {
+      var events = [
+        { title: "Annual Day Celebration", cat: "Celebrations", date: "Sample Date • Auditorium", desc: "An evening of student performances, music, and annual recognition celebrating creativity and togetherness.", img: "https://lh3.googleusercontent.com/aida/ALJJyrACPQ2GvMUCz9R7NFFc6_7EqYlg1zOQh0Wyq4Ykn_YV9ckjH-3-1jwaAmeNPEAZnCw2MUtRYxowUUau6Vrr5SeP8BBUKY605NBX90TLjyqwTiOTpw_-WQJxb4cZINEPh1M5KFnWhZx2oqxWNGbxaJbtBdAAH1Eck7EkJTqEGVQR2LRTY5Hqucgr1xFzmAnPLlaohY5LvxPqSHlm7o5Aq2Cl4Q_aYorV8HfFu5xGSF4fKhE7OO33alAIW40", extra1: "https://lh3.googleusercontent.com/aida/ALJJyrAuskgbgL31r1hZ-mvk4xpF-HMHL2Qc1v-du1XvYxU69cGLC3F_KXPLo695iezVuACqEebtWa_3iZ7ih7FNuXzsdT5diKk_eLljE538E_M_WXgnEP7P5UzQRumkn58mwuulSw7c-lVz_w4HgXIv-ZAw_V32eVQ0beUAkTZQyNrZR7nNPX_8yzYP7av8PpTxH-_W_icpNolOWvvcUVj60AkHGoFzo-KCt4yBAv7AdN-Pp2toMjD6kMC0", extra2: "https://lh3.googleusercontent.com/aida/ALJJyrCiHCRs8_5zJjEV0hCiIqiSS6M7NmPkZTH5LoBFQ-axtyAESBy6KiPRvLCDifDhd8HGA9A5KSMxIOPN8Po7eTo2Dx4MjtrUnKSqtCOtXqscXqFCUsW1vyBCoP21Kk9-vF4GU4dNGmCJr3EpdJAy_0NuCHi5UxdD0jXZz6DWTQrHXae7aaxGmYfGw2gOsckkaRce-xY17vGjXvCqaQ2a3g3IJ1tI9_TqKn4ZO_6U_CsLSGsFC51jW4_Kz1FbRy63" },
+        { title: "Sports Day", cat: "Sports", date: "Sample Date • Sports Ground", desc: "Track races, house relays, and outdoor athletics fostering sportsmanship and physical wellness.", img: "https://lh3.googleusercontent.com/aida/ALJJyrBbJlDGQjwBTYnRlg4arrprJyHyOo42LL8eMDu-Aa97PJ6RLXrUUsUr9PDl59MJHdum2dZTtWYUs053Ai8uN6ytCoMkFFnlyrfbDun11EbE9486_UnHuDgsmu52u2hm3wcYI6UdeNwnB2s86JZ5iaKVqgkIeCB9AVqybiLDh6eHO51yaNJXi9Df5j3WXl0ylFYOxV7swetnAyKpHhKZTanOP2tUXyFsD9CVGZ_O0G7IAymyTNZQGBDpTug", extra1: "https://lh3.googleusercontent.com/aida/ALJJyrA8CwtK5msljP_BUWMdzAM-_t-mQcyILiesBsp2fcpe_ooGt3oRqxn6X2V3VutbX4b696KaQRlmoe1TcwTBLR9KRDC4_RUeQvAghP7Z1SeTAL_RZ2n7REkzvNWAdMPjL767s7Q9haVO3iiBa11Om85okhE_hKbTMLuMKj1FJxK4izBgGpWe7Ewtuf_qlvjYnk2w0LMLGR1PWbr6haVAYlCZ-_HSYQnVa-jX1OVAORBa38bfHSZ1PbKOOA", extra2: "https://lh3.googleusercontent.com/aida/ALJJyrDHLClTldDCVmOnxO735IX83pT-qHdKBuUMd6kBHIKLQD_naL6yB5Eymga6xnkY6Trijb4nzLQfIn8KRAAZgYSlbW6QRP13VBuWHHOjHsbKxhuFUskd1gsD8Vdns9WXYOGISkWeQKLVemp4k4ZtWe8Xkw0Ts-9LKEYkk0FlOzmfCe5zyROiJAXhtoxn3ZqCigvVAPK0Qc50VcFRoytZSvKoVPuIKTPtjpdBJKuJzsUGvg3hX-L1ipN8JQlv-EQ" },
+        { title: "Independence Day Celebration", cat: "Celebrations", date: "Sample Date • Campus Ground", desc: "Morning flag hoisting, patriotic songs, and student speeches honoring national pride.", img: "https://lh3.googleusercontent.com/aida/ALJJyrCLJjeGfpYNwqYK1in8RtJkrdjwtebJSjk2_7CY2STxL8KUXIgPTwwBaT6ppireGSzohkrTYpj0WN_JI0U_Wz4_hm_yB-npjfUVmgoxFZC_kg_Fm-U2EOpMMdLC0xqHrLuyskXW96rZIgh80rnzeTJMa1KKUgU4lxKJjMpvJaKAN4TMk0B0d2Y0WepJ4vtairGDZgr_iR0ZIL61twtBY6jRAa_h0XMTeU0jSJ2Q-fAK35evCjEAy0quuN4eL_D2wQ", extra1: "https://lh3.googleusercontent.com/aida/ALJJyrAuskgbgL31r1hZ-mvk4xpF-HMHL2Qc1v-du1XvYxU69cGLC3F_KXPLo695iezVuACqEebtWa_3iZ7ih7FNuXzsdT5diKk_eLljE538E_M_WXgnEP7P5UzQRumkn58mwuulSw7c-lVz_w4HgXIv-ZAw_V32eVQ0beUAkTZQyNrZR7nNPX_8yzYP7av8PpTxH-_W_icpNolOWvvcUVj60AkHGoFzo-KCt4yBAv7AdN-Pp2toMjD6kMC0", extra2: "https://lh3.googleusercontent.com/aida/ALJJyrDHLClTldDCVmOnxO735IX83pT-qHdKBuUMd6kBHIKLQD_naL6yB5Eymga6xnkY6Trijb4nzLQfIn8KRAAZgYSlbW6QRP13VBuWHHOjHsbKxhuFUskd1gsD8Vdns9WXYOGISkWeQKLVemp4k4ZtWe8Xkw0Ts-9LKEYkk0FlOzmfCe5zyROiJAXhtoxn3ZqCigvVAPK0Qc50VcFRoytZSvKoVPuIKTPtjpdBJKuJzsUGvg3hX-L1ipN8JQlv-EQ" },
+        { title: "Science Exhibition", cat: "Academic", date: "Sample Date • Academic Block", desc: "Interactive student models and scientific demonstrations encouraging inquiry and innovation.", img: "https://lh3.googleusercontent.com/aida/ALJJyrBjRl1e4Q_NNpztDuFdnqC_9_Vt5q8uhhyX4Myv7N8yj0-mFK6sGVdN5u0NYRb59sUDNmaei1fF6i7SeIdWk_RbyXFcBy2wmJ-a2PAEVZUN8dgM0Po4eEXdxLY9nzcrdQhbQ2Ke5UZ-MlUoYuyJKOXtJcBIyi49ImfhJREEf2l97qEB6HjAn-h_twoz62K3SNLTVPwPrNXIQJGA4OSDsQgBQiBDheCTjHdCFKJ0IVyy06Zl6wn9ClN3wWllmC8Xh7Xryg", extra1: "https://lh3.googleusercontent.com/aida/ALJJyrCN8R4gU-zOK_9_HG1_1bOnUZR34M_RPL6ja2RR9qCtLgz9yCFh50tzpbJF2QZlisUmUylmTA_V13wcXub85LR8k2GrLvrRsGcBQli1-NwwlbwvhtFl7oBUXpwthCudwVJPUSQ5xJq4DtWAiu1WzOfDCOmzk8_pQaHv-GisLTZLN3nTKR3w1YU1Tc3-WY-4UxjQ4J_bt6NOKMrRHVjp8omWCgPodjOGPAyzD4SwjPjqkkVgS-d0_01J", extra2: "https://lh3.googleusercontent.com/aida/ALJJyrDSEyMI2-krkhpv7pCnBQ91joBv3HLLc3zDMTcd44kYR2JRW1iqXmbnh7SsDDHV4-MIoZD-sIs9IwpQh_dSr1B3a6ORrD6n5Ira6PESgN7nXMGdLV7faK3-BgMGgfIoNG6k54_9ddKqYXeQP8mX36R64RuA1h8nF3qa5l6XHjFD-Lc5TV9nnQfUA_HJkuxtgELom3woL1QiQ1KrQc4XAZxQJnYVe5stENjgLx-B1v4ac9RNr1JIAQu9kkSTPAThfn5w1w" },
+        { title: "Republic Day Celebration", cat: "Celebrations", date: "Sample Date • Campus Ground", desc: "March-past, cultural presentations, and reflections on constitutional values.", img: "https://lh3.googleusercontent.com/aida/ALJJyrCLJjeGfpYNwqYK1in8RtJkrdjwtebJSjk2_7CY2STxL8KUXIgPTwwBaT6ppireGSzohkrTYpj0WN_JI0U_Wz4_hm_yB-npjfUVmgoxFZC_kg_Fm-U2EOpMMdLC0xqHrLuyskXW96rZIgh80rnzeTJMa1KKUgU4lxKJjMpvJaKAN4TMk0B0d2Y0WepJ4vtairGDZgr_iR0ZIL61twtBY6jRAa_h0XMTeU0jSJ2Q-fAK35evCjEAy0quuN4eL_D2wQ", extra1: "https://lh3.googleusercontent.com/aida/ALJJyrACPQ2GvMUCz9R7NFFc6_7EqYlg1zOQh0Wyq4Ykn_YV9ckjH-3-1jwaAmeNPEAZnCw2MUtRYxowUUau6Vrr5SeP8BBUKY605NBX90TLjyqwTiOTpw_-WQJxb4cZINEPh1M5KFnWhZx2oqxWNGbxaJbtBdAAH1Eck7EkJTqEGVQR2LRTY5Hqucgr1xFzmAnPLlaohY5LvxPqSHlm7o5Aq2Cl4Q_aYorV8HfFu5xGSF4fKhE7OO33alAIW40", extra2: "https://lh3.googleusercontent.com/aida/ALJJyrAuskgbgL31r1hZ-mvk4xpF-HMHL2Qc1v-du1XvYxU69cGLC3F_KXPLo695iezVuACqEebtWa_3iZ7ih7FNuXzsdT5diKk_eLljE538E_M_WXgnEP7P5UzQRumkn58mwuulSw7c-lVz_w4HgXIv-ZAw_V32eVQ0beUAkTZQyNrZR7nNPX_8yzYP7av8PpTxH-_W_icpNolOWvvcUVj60AkHGoFzo-KCt4yBAv7AdN-Pp2toMjD6kMC0" },
+        { title: "Art and Drawing Competition", cat: "Competitions", date: "Sample Date • Activity Hall", desc: "Young artists expressing imagination through colors, sketching, and creative themes.", img: "https://lh3.googleusercontent.com/aida/ALJJyrCIyawJJQrFaF59V0ECFOoflC-K64l5cep4pmT3lT1bc0e2QhTteU6tmfsYJd6B7_oN6tFS2UrXLjihTvzePveADerqRKK_QRmVOv1TeROww4oIl8ntMf4IvU4gXFxs3_Xfv-Md5irErCZMvEAfKsALAyVq3SK_cNC9bC6mDJFquOKPCGY1H5mCHOBM4BnS1fWmM0OyWE_qj3nOhgYV42iNywyJ9h3ikyfB6gzf_80a1OmoHeqjatj0pTr34Bywqg", extra1: "https://lh3.googleusercontent.com/aida/ALJJyrCN8R4gU-zOK_9_HG1_1bOnUZR34M_RPL6ja2RR9qCtLgz9yCFh50tzpbJF2QZlisUmUylmTA_V13wcXub85LR8k2GrLvrRsGcBQli1-NwwlbwvhtFl7oBUXpwthCudwVJPUSQ5xJq4DtWAiu1WzOfDCOmzk8_pQaHv-GisLTZLN3nTKR3w1YU1Tc3-WY-4UxjQ4J_bt6NOKMrRHVjp8omWCgPodjOGPAyzD4SwjPjqkkVgS-d0_01J", extra2: "https://lh3.googleusercontent.com/aida/ALJJyrAuskgbgL31r1hZ-mvk4xpF-HMHL2Qc1v-du1XvYxU69cGLC3F_KXPLo695iezVuACqEebtWa_3iZ7ih7FNuXzsdT5diKk_eLljE538E_M_WXgnEP7P5UzQRumkn58mwuulSw7c-lVz_w4HgXIv-ZAw_V32eVQ0beUAkTZQyNrZR7nNPX_8yzYP7av8PpTxH-_W_icpNolOWvvcUVj60AkHGoFzo-KCt4yBAv7AdN-Pp2toMjD6kMC0" },
+        { title: "Educational Workshop", cat: "Workshops", date: "Sample Date • Smart Classroom", desc: "Hands-on learning sessions introducing practical skills, collaboration, and curiosity.", img: "https://lh3.googleusercontent.com/aida/ALJJyrDHNruYqOTa9zHvfuckEjMEqrCbJp8061lciw5rZKzW21DQJi95W9_u_klZ4mYrscKGlImQlBFKV4WGT48alpQfeQVlTHV4k2pq77QkBvgjE4ikHZkUODjnB2GTF-O4nOD3Y8v6VLFVpd1VzS6e6u3RdxDnygVIfMcUFFI4KQ2I38jSH8I2v06-sK8eEr6TPuIKaLaFQ45I8ZhU_4j6JhFCtc1CEJswAv32GuvzBwhTZmk-j9BnWANa", extra1: "https://lh3.googleusercontent.com/aida/ALJJyrDSEyMI2-krkhpv7pCnBQ91joBv3HLLc3zDMTcd44kYR2JRW1iqXmbnh7SsDDHV4-MIoZD-sIs9IwpQh_dSr1B3a6ORrD6n5Ira6PESgN7nXMGdLV7faK3-BgMGgfIoNG6k54_9ddKqYXeQP8mX36R64RuA1h8nF3qa5l6XHjFD-Lc5TV9nnQfUA_HJkuxtgELom3woL1QiQ1KrQc4XAZxQJnYVe5stENjgLx-B1v4ac9RNr1JIAQu9kkSTPAThfn5w1w", extra2: "https://lh3.googleusercontent.com/aida/ALJJyrAgqqgeQH6jpDHNZjAapWwvSmEwmo7kP-Zsxk-OEBpfJjmH8R0pPtZ3H_a4166LJnlOVXZRaaxwnWhOBtt464WYPO7RME-Pzibofjruj57SHx_7EVGYLCkWjOkCupBv0hAPqor6xUkgApr3ovrhpV7lgktAPROz62Zk2u_F63-_Ls_0N-SsEa73eRBAlOl3gEo5EXoh18bsS9PmDLRv83iKgNPAZu_Wgi1ZescZ8v9Qj5OpwZ4RRCsax2Y" },
+        { title: "Cultural Program", cat: "Cultural", date: "Sample Date • Auditorium", desc: "Vibrant folk dances, music, and heritage showcases celebrating India's cultural diversity.", img: "https://lh3.googleusercontent.com/aida/ALJJyrAuskgbgL31r1hZ-mvk4xpF-HMHL2Qc1v-du1XvYxU69cGLC3F_KXPLo695iezVuACqEebtWa_3iZ7ih7FNuXzsdT5diKk_eLljE538E_M_WXgnEP7P5UzQRumkn58mwuulSw7c-lVz_w4HgXIv-ZAw_V32eVQ0beUAkTZQyNrZR7nNPX_8yzYP7av8PpTxH-_W_icpNolOWvvcUVj60AkHGoFzo-KCt4yBAv7AdN-Pp2toMjD6kMC0", extra1: "https://lh3.googleusercontent.com/aida/ALJJyrACPQ2GvMUCz9R7NFFc6_7EqYlg1zOQh0Wyq4Ykn_YV9ckjH-3-1jwaAmeNPEAZnCw2MUtRYxowUUau6Vrr5SeP8BBUKY605NBX90TLjyqwTiOTpw_-WQJxb4cZINEPh1M5KFnWhZx2oqxWNGbxaJbtBdAAH1Eck7EkJTqEGVQR2LRTY5Hqucgr1xFzmAnPLlaohY5LvxPqSHlm7o5Aq2Cl4Q_aYorV8HfFu5xGSF4fKhE7OO33alAIW40", extra2: "https://lh3.googleusercontent.com/aida/ALJJyrBYcCZ4DcWelVbUTiSHUk4KdC7NNBglSYbSzLAHpY8kNvkDy9P7xVmMXnFl4hvC6PHYLqEhSjT63C1Z7y2Aors4dmIGS3lUcIj-JcbF6hMVF31NQVGFDd5S4KvN-BkHTTJKXD_qEbOSUzBUkgTSTFxt0QZAWCR9ey69gdIE2IuKHCBYzZT04maLV6e49U2lnEFQdvrm4_QdtxcERsss2SQrQN74UlE120hRCaqOQR9zSpDmTmzhIs3uy_Dw1XvZMg" },
+        { title: "Academic Award Ceremony", cat: "Academic", date: "Sample Date • Auditorium", desc: "Recognizing consistent effort, curiosity, and milestone achievements across grades.", img: "https://lh3.googleusercontent.com/aida/ALJJyrCiHCRs8_5zJjEV0hCiIqiSS6M7NmPkZTH5LoBFQ-axtyAESBy6KiPRvLCDifDhd8HGA9A5KSMxIOPN8Po7eTo2Dx4MjtrUnKSqtCOtXqscXqFCUsW1vyBCoP21Kk9-vF4GU4dNGmCJr3EpdJAy_0NuCHi5UxdD0jXZz6DWTQrHXae7aaxGmYfGw2gOsckkaRce-xY17vGjXvCqaQ2a3g3IJ1tI9_TqKn4ZO_6U_CsLSGsFC51jW4_Kz1FbRy63", extra1: "https://lh3.googleusercontent.com/aida/ALJJyrACPQ2GvMUCz9R7NFFc6_7EqYlg1zOQh0Wyq4Ykn_YV9ckjH-3-1jwaAmeNPEAZnCw2MUtRYxowUUau6Vrr5SeP8BBUKY605NBX90TLjyqwTiOTpw_-WQJxb4cZINEPh1M5KFnWhZx2oqxWNGbxaJbtBdAAH1Eck7EkJTqEGVQR2LRTY5Hqucgr1xFzmAnPLlaohY5LvxPqSHlm7o5Aq2Cl4Q_aYorV8HfFu5xGSF4fKhE7OO33alAIW40", extra2: "https://lh3.googleusercontent.com/aida/ALJJyrDSEyMI2-krkhpv7pCnBQ91joBv3HLLc3zDMTcd44kYR2JRW1iqXmbnh7SsDDHV4-MIoZD-sIs9IwpQh_dSr1B3a6ORrD6n5Ira6PESgN7nXMGdLV7faK3-BgMGgfIoNG6k54_9ddKqYXeQP8mX36R64RuA1h8nF3qa5l6XHjFD-Lc5TV9nnQfUA_HJkuxtgELom3woL1QiQ1KrQc4XAZxQJnYVe5stENjgLx-B1v4ac9RNr1JIAQu9kkSTPAThfn5w1w" }
+      ];
+
+      var grid = document.getElementById('events-grid');
+      var emptyEl = document.getElementById('events-empty');
+      var searchInput = document.getElementById('event-search');
+      var filterBtns = document.querySelectorAll('.event-filter-btn');
+      var activeCat = 'All';
+
+      var modal = document.getElementById('event-modal');
+      function openEventModal(ev) {
+        document.getElementById('event-modal-img').src = ev.img;
+        document.getElementById('event-modal-img').alt = ev.title;
+        document.getElementById('event-modal-cat').textContent = ev.cat;
+        document.getElementById('event-modal-meta').textContent = ev.date;
+        document.getElementById('event-modal-title').textContent = ev.title;
+        document.getElementById('event-modal-desc').textContent = ev.desc;
+        document.getElementById('event-modal-extra1').src = ev.extra1;
+        document.getElementById('event-modal-extra2').src = ev.extra2;
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      }
+
+      document.getElementById('event-modal-close').addEventListener('click', function () {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      });
+      modal.addEventListener('click', function (e) {
+        if (e.target === modal) {
+          modal.classList.add('hidden');
+          modal.classList.remove('flex');
+        }
+      });
+
+      var featuredBtn = document.getElementById('featured-explore-btn');
+      if (featuredBtn) featuredBtn.addEventListener('click', function () { openEventModal(events[0]); });
+      document.querySelectorAll('.open-event-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var idx = parseInt(btn.getAttribute('data-event-index'), 10);
+          openEventModal(events[idx] || events[0]);
+        });
+      });
+
+      function renderEvents() {
+        var q = (searchInput.value || '').toLowerCase().trim();
+        var filtered = events.filter(function (ev) {
+          var matchesCat = activeCat === 'All' || ev.cat === activeCat;
+          var matchesQ = !q || ev.title.toLowerCase().indexOf(q) !== -1 || ev.cat.toLowerCase().indexOf(q) !== -1;
+          return matchesCat && matchesQ;
+        });
+
+        grid.innerHTML = '';
+        emptyEl.classList.toggle('hidden', filtered.length > 0);
+        filtered.forEach(function (ev) {
+          var card = document.createElement('article');
+          card.className = 'h-full bg-surface rounded-lg overflow-hidden border border-outline-variant/40 flex flex-col group';
+          card.innerHTML =
+            '<div class="aspect-[16/10] w-full overflow-hidden">' +
+              '<img src="' + ev.img + '" alt="' + ev.title + '" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" />' +
+            '</div>' +
+            '<div class="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">' +
+              '<div class="flex flex-col gap-gutter-xs">' +
+                '<div class="flex items-center justify-between gap-gutter-sm">' +
+                  '<span class="bg-accent text-on-accent font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full">' + ev.cat + '</span>' +
+                  '<span class="inline-flex items-center gap-1 font-label text-label-sm text-on-surface-variant"><span class="material-symbols-outlined text-body-sm" aria-hidden="true">calendar_today</span>Sample Date</span>' +
+                '</div>' +
+                '<h3 class="font-headline text-title-lg text-on-surface pt-gutter-xs">' + ev.title + '</h3>' +
+                '<p class="font-body text-body-sm text-on-surface-variant line-clamp-2">' + ev.desc + '</p>' +
+              '</div>' +
+              '<button type="button" class="view-event-btn self-start inline-flex items-center gap-gutter-xs font-label text-label-md text-primary hover:underline">' +
+                '<span>View Event</span>' +
+                '<span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>' +
+              '</button>' +
+            '</div>';
+          card.querySelector('.view-event-btn').addEventListener('click', function () {
+            openEventModal(ev);
+          });
+          grid.appendChild(card);
+        });
+      }
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeCat = btn.getAttribute('data-filter');
+          filterBtns.forEach(function (b) {
+            b.classList.remove('bg-accent', 'text-on-accent');
+            b.classList.add('bg-surface', 'text-on-surface');
+          });
+          btn.classList.remove('bg-surface', 'text-on-surface');
+          btn.classList.add('bg-accent', 'text-on-accent');
+          renderEvents();
+        });
+      });
+
+      searchInput.addEventListener('input', renderEvents);
+      renderEvents();
+
+      // Gallery Lightbox
+      var gallery = [
+        { img: "https://lh3.googleusercontent.com/aida/ALJJyrACPQ2GvMUCz9R7NFFc6_7EqYlg1zOQh0Wyq4Ykn_YV9ckjH-3-1jwaAmeNPEAZnCw2MUtRYxowUUau6Vrr5SeP8BBUKY605NBX90TLjyqwTiOTpw_-WQJxb4cZINEPh1M5KFnWhZx2oqxWNGbxaJbtBdAAH1Eck7EkJTqEGVQR2LRTY5Hqucgr1xFzmAnPLlaohY5LvxPqSHlm7o5Aq2Cl4Q_aYorV8HfFu5xGSF4fKhE7OO33alAIW40", caption: "School Celebrations — Annual Day Showcase (Sample)" },
+        { img: "https://lh3.googleusercontent.com/aida/ALJJyrDSEyMI2-krkhpv7pCnBQ91joBv3HLLc3zDMTcd44kYR2JRW1iqXmbnh7SsDDHV4-MIoZD-sIs9IwpQh_dSr1B3a6ORrD6n5Ira6PESgN7nXMGdLV7faK3-BgMGgfIoNG6k54_9ddKqYXeQP8mX36R64RuA1h8nF3qa5l6XHjFD-Lc5TV9nnQfUA_HJkuxtgELom3woL1QiQ1KrQc4XAZxQJnYVe5stENjgLx-B1v4ac9RNr1JIAQu9kkSTPAThfn5w1w", caption: "Classroom Activities — Interactive Learning (Sample)" },
+        { img: "https://lh3.googleusercontent.com/aida/ALJJyrBbJlDGQjwBTYnRlg4arrprJyHyOo42LL8eMDu-Aa97PJ6RLXrUUsUr9PDl59MJHdum2dZTtWYUs053Ai8uN6ytCoMkFFnlyrfbDun11EbE9486_UnHuDgsmu52u2hm3wcYI6UdeNwnB2s86JZ5iaKVqgkIeCB9AVqybiLDh6eHO51yaNJXi9Df5j3WXl0ylFYOxV7swetnAyKpHhKZTanOP2tUXyFsD9CVGZ_O0G7IAymyTNZQGBDpTug", caption: "Sports Competitions — Annual Athletics (Sample)" },
+        { img: "https://lh3.googleusercontent.com/aida/ALJJyrAuskgbgL31r1hZ-mvk4xpF-HMHL2Qc1v-du1XvYxU69cGLC3F_KXPLo695iezVuACqEebtWa_3iZ7ih7FNuXzsdT5diKk_eLljE538E_M_WXgnEP7P5UzQRumkn58mwuulSw7c-lVz_w4HgXIv-ZAw_V32eVQ0beUAkTZQyNrZR7nNPX_8yzYP7av8PpTxH-_W_icpNolOWvvcUVj60AkHGoFzo-KCt4yBAv7AdN-Pp2toMjD6kMC0", caption: "Cultural Performances — Heritage & Arts (Sample)" },
+        { img: "https://lh3.googleusercontent.com/aida/ALJJyrCIyawJJQrFaF59V0ECFOoflC-K64l5cep4pmT3lT1bc0e2QhTteU6tmfsYJd6B7_oN6tFS2UrXLjihTvzePveADerqRKK_QRmVOv1TeROww4oIl8ntMf4IvU4gXFxs3_Xfv-Md5irErCZMvEAfKsALAyVq3SK_cNC9bC6mDJFquOKPCGY1H5mCHOBM4BnS1fWmM0OyWE_qj3nOhgYV42iNywyJ9h3ikyfB6gzf_80a1OmoHeqjatj0pTr34Bywqg", caption: "Art & Creativity — Student Painting (Sample)" },
+        { img: "https://lh3.googleusercontent.com/aida/ALJJyrBjRl1e4Q_NNpztDuFdnqC_9_Vt5q8uhhyX4Myv7N8yj0-mFK6sGVdN5u0NYRb59sUDNmaei1fF6i7SeIdWk_RbyXFcBy2wmJ-a2PAEVZUN8dgM0Po4eEXdxLY9nzcrdQhbQ2Ke5UZ-MlUoYuyJKOXtJcBIyi49ImfhJREEf2l97qEB6HjAn-h_twoz62K3SNLTVPwPrNXIQJGA4OSDsQgBQiBDheCTjHdCFKJ0IVyy06Zl6wn9ClN3wWllmC8Xh7Xryg", caption: "Science Exhibitions — Student Models (Sample)" },
+        { img: "https://lh3.googleusercontent.com/aida/ALJJyrCN8R4gU-zOK_9_HG1_1bOnUZR34M_RPL6ja2RR9qCtLgz9yCFh50tzpbJF2QZlisUmUylmTA_V13wcXub85LR8k2GrLvrRsGcBQli1-NwwlbwvhtFl7oBUXpwthCudwVJPUSQ5xJq4DtWAiu1WzOfDCOmzk8_pQaHv-GisLTZLN3nTKR3w1YU1Tc3-WY-4UxjQ4J_bt6NOKMrRHVjp8omWCgPodjOGPAyzD4SwjPjqkkVgS-d0_01J", caption: "Group Activities — Collaborative Projects (Sample)" },
+        { img: "https://lh3.googleusercontent.com/aida/ALJJyrCiHCRs8_5zJjEV0hCiIqiSS6M7NmPkZTH5LoBFQ-axtyAESBy6KiPRvLCDifDhd8HGA9A5KSMxIOPN8Po7eTo2Dx4MjtrUnKSqtCOtXqscXqFCUsW1vyBCoP21Kk9-vF4GU4dNGmCJr3EpdJAy_0NuCHi5UxdD0jXZz6DWTQrHXae7aaxGmYfGw2gOsckkaRce-xY17vGjXvCqaQ2a3g3IJ1tI9_TqKn4ZO_6U_CsLSGsFC51jW4_Kz1FbRy63", caption: "Award Ceremonies — Student Recognition (Sample)" }
+      ];
+
+      var lightbox = document.getElementById('gallery-lightbox');
+      var lbIdx = 0;
+
+      function showLightbox(idx) {
+        lbIdx = (idx + gallery.length) % gallery.length;
+        document.getElementById('lightbox-img').src = gallery[lbIdx].img;
+        document.getElementById('lightbox-img').alt = gallery[lbIdx].caption;
+        document.getElementById('lightbox-caption').textContent = gallery[lbIdx].caption;
+        document.getElementById('lightbox-counter').textContent = (lbIdx + 1) + ' / ' + gallery.length;
+        lightbox.classList.remove('hidden');
+        lightbox.classList.add('flex');
+      }
+
+      document.querySelectorAll('.gallery-item').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          showLightbox(parseInt(btn.getAttribute('data-gallery-index'), 10));
+        });
+      });
+      document.getElementById('lightbox-close').addEventListener('click', function () {
+        lightbox.classList.add('hidden');
+        lightbox.classList.remove('flex');
+      });
+      document.getElementById('lightbox-prev').addEventListener('click', function () { showLightbox(lbIdx - 1); });
+      document.getElementById('lightbox-next').addEventListener('click', function () { showLightbox(lbIdx + 1); });
+      document.addEventListener('keydown', function (e) {
+        if (lightbox.classList.contains('hidden')) return;
+        if (e.key === 'Escape') { lightbox.classList.add('hidden'); lightbox.classList.remove('flex'); }
+        if (e.key === 'ArrowLeft') showLightbox(lbIdx - 1);
+        if (e.key === 'ArrowRight') showLightbox(lbIdx + 1);
+      });
+    })();
+  </script>
+
+
+</body></html>

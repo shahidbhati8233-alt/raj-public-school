@@ -1,0 +1,843 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admission — RPS | Raj Public School</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="eaf060b851ece29c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-forest-teal': '#092F30',
+        'fresh-lime-green': '#ADF078',
+        'warm-cream': '#F5F5EB',
+        'dark-teal': '#102D2B',
+        'primary': '#092F30',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#113637',
+        'on-primary-container': '#C5E9EA',
+        'accent': '#ADF078',
+        'on-accent': '#092F30',
+        'accent-soft': '#CFFFA7',
+        'surface': '#FFFFFF',
+        'on-surface': '#102D2B',
+        'surface-warm': '#F5F5EB',
+        'on-surface-warm': '#102D2B',
+        'surface-container-low': '#F1F1E7',
+        'surface-container': '#E3E3D9',
+        'on-surface-variant': '#414848',
+        'outline': '#717878',
+        'outline-variant': '#C1C8C8',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'headline-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-sm': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+    }
+    .hero-scrim {
+      background: linear-gradient(90deg, #092F30 0%, #092F30 42%, rgba(9, 47, 48, 0.85) 62%, rgba(9, 47, 48, 0.25) 100%);
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-surface text-on-surface font-body antialiased overflow-x-hidden">
+
+  <!-- Top Announcement Bar -->
+  <div class="bg-accent text-on-accent border-b border-primary/10">
+    <div class="max-w-[1200px] mx-auto px-gutter-lg py-gutter-sm flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-xl">
+        <span class="inline-flex items-center gap-gutter-sm font-label text-label-md" data-design-text-token="label-md">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">campaign</span>
+          Admissions Open 2027–28
+        </span>
+        <a href="mailto:admissions@rajpublicschool.edu.in" class="inline-flex items-center gap-gutter-sm font-label text-label-md hover:underline" data-design-text-token="label-md">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">mail</span>
+          admissions@rajpublicschool.edu.in
+        </a>
+      </div>
+      <div class="flex items-center gap-gutter-md">
+        <span class="font-label text-label-md" data-design-text-token="label-md">Follow Us —</span>
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#facebook" aria-label="Facebook" class="inline-flex items-center justify-center w-7 h-7 rounded-full text-on-accent hover:bg-primary/10 transition-colors duration-state-change">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"></path></svg>
+          </a>
+          <a href="#instagram" aria-label="Instagram" class="inline-flex items-center justify-center w-7 h-7 rounded-full text-on-accent hover:bg-primary/10 transition-colors duration-state-change">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"></path></svg>
+          </a>
+          <a href="#youtube" aria-label="YouTube" class="inline-flex items-center justify-center w-7 h-7 rounded-full text-on-accent hover:bg-primary/10 transition-colors duration-state-change">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.58 7.19c-.23-.86-.91-1.54-1.77-1.77C18.25 5 12 5 12 5s-6.25 0-7.81.42c-.86.23-1.54.91-1.77 1.77C2 8.75 2 12 2 12s0 3.25.42 4.81c.23.86.91 1.54 1.77 1.77C5.75 19 12 19 12 19s6.25 0 7.81-.42c.86-.23 1.54-.91 1.77-1.77C22 15.25 22 12 22 12s0-3.25-.42-4.81zM10 15V9l5.2 3-5.2 3z"></path></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Main Navigation Header (Shell Parity) -->
+  <header class="sticky top-0 z-40 bg-primary text-on-primary border-b border-on-primary/10">
+    <div class="max-w-[1200px] mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-lg">
+      <a href="index.html" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-sm">
+        <div class="w-10 h-10 rounded-full bg-accent text-on-accent flex items-center justify-center shrink-0" aria-hidden="true">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3L4 7v5c0 5.25 3.4 9.74 8 11 4.6-1.26 8-5.75 8-11V7l-8-4z"></path>
+            <path d="M9 12l2 2 4-4"></path>
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md text-on-primary leading-none" data-design-text-token="title-md">Raj Public School</span>
+          <span class="font-label text-label-sm text-accent tracking-wider uppercase" data-design-text-token="label-sm">RPS • Campus</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation" class="flex items-center gap-gutter-xl">
+        <a href="index.html" class="font-label text-label-lg text-on-primary/90 hover:text-accent transition-colors duration-state-change" data-design-text-token="label-lg">Home</a>
+        <a href="about.html" class="font-label text-label-lg text-on-primary/90 hover:text-accent transition-colors duration-state-change" data-design-text-token="label-lg">About Us</a>
+        <a href="teachers.html" class="font-label text-label-lg text-on-primary/90 hover:text-accent transition-colors duration-state-change" data-design-text-token="label-lg">Teachers</a>
+        <a href="events.html" class="font-label text-label-lg text-on-primary/90 hover:text-accent transition-colors duration-state-change" data-design-text-token="label-lg">Events</a>
+        <a href="admission.html" aria-current="page" class="font-label text-label-lg text-accent transition-colors duration-state-change" data-design-text-token="label-lg">Admission</a>
+        <a href="contact.html" class="font-label text-label-lg text-on-primary/90 hover:text-accent transition-colors duration-state-change" data-design-text-token="label-lg">Contact</a>
+      </nav>
+
+      <a href="#enquiry-form" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center gap-gutter-sm bg-accent text-on-accent font-label text-label-lg pl-gutter-lg pr-gutter-sm py-gutter-sm rounded-full transition-colors duration-state-change ease-state-change hover:bg-accent-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-on-primary">
+        <span data-design-text-token="label-lg">Apply Now</span>
+        <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary text-on-primary" aria-hidden="true">
+          <span class="material-symbols-outlined text-body-md">keyboard_double_arrow_right</span>
+        </span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Admission Hero Section (~400px tall) -->
+    <section class="relative bg-primary text-on-primary overflow-hidden">
+      <div class="absolute inset-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCRyWZsXJeh9xuBwp8Yrrpkxad-a9zPucBbX3qQA49nXLVaT4lT7c00zrvsMQBKcAUaPcBQ-RiwlK_Qd3pASgH8-V6bmjLRhHHN1zzCVP3ThW_w_ytdJp330IE4C7GtfBU__q3mhAPGooZzQPJk1eC7E4srEZFlfcoRhYlIjj6iiqckEi8fYwUQQK-QB-qLr_D92JOw90Y-j86JQqXkjiWo-FBsM_gPeZIF8IRUdpsMdPYZezbSInq3Ujuvgb6QNQ" alt="Cheerful Indian school students with their parents at Raj Public School campus" class="w-full h-full object-cover object-right" data-stitch-original-src="7bd8443d5e1b947b===../../images/admission_hero_parents.jpg">
+        <div class="absolute inset-0 hero-scrim"></div>
+      </div>
+
+      <div class="relative max-w-[1200px] mx-auto px-gutter-lg min-h-[400px] py-section-sm flex items-center">
+        <div class="max-w-2xl flex flex-col items-start gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <nav aria-label="Breadcrumb" class="inline-flex items-center gap-gutter-sm bg-primary-container border border-on-primary/20 px-gutter-md py-gutter-xs rounded-full">
+              <a href="index.html" class="font-label text-label-sm text-on-primary-container hover:text-accent" data-design-text-token="label-sm">Home</a>
+              <span class="font-label text-label-sm text-on-primary-container" aria-hidden="true">/</span>
+              <span class="font-label text-label-sm text-accent" data-design-text-token="label-sm">Admission</span>
+            </nav>
+            <span class="bg-accent text-on-accent font-label text-label-sm px-gutter-md py-gutter-xs rounded-full" data-design-text-token="label-sm">Admissions 2027–28</span>
+          </div>
+
+          <h1 class="font-display text-display-lg text-on-primary text-balance" data-design-text-token="display-lg">
+            A Brighter Future <span class="text-accent">Starts Here.</span>
+          </h1>
+
+          <p class="font-body text-body-lg text-on-primary-container max-w-xl text-pretty" data-design-text-token="body-lg">
+            Begin your child&#39;s educational journey with Raj Public School, where learning, confidence, creativity, and strong values come together.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <a href="#enquiry-form" class="inline-flex items-center gap-gutter-sm bg-accent text-on-accent font-label text-label-lg pl-gutter-lg pr-gutter-sm py-gutter-sm rounded-full transition-colors duration-state-change hover:bg-accent-soft">
+              <span data-design-text-token="label-lg">Start Admission Enquiry</span>
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary text-on-primary" aria-hidden="true">
+                <span class="material-symbols-outlined text-body-md">keyboard_double_arrow_right</span>
+              </span>
+            </a>
+
+            <a href="https://wa.me/919876543210?text=Hello%20Raj%20Public%20School%2C%20I%20would%20like%20to%20enquire%20about%20admissions." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm bg-primary-container text-on-primary border border-on-primary/25 font-label text-label-lg px-gutter-lg py-gutter-md rounded-full transition-colors duration-state-change hover:bg-primary">
+              <span class="material-symbols-outlined text-accent text-title-md" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg">Talk to Us on WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Admission Introduction -->
+    <section class="bg-surface-warm text-on-surface py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg flex flex-col gap-section-sm">
+        <div class="grid grid-cols-12 gap-gutter-xl items-end">
+          <div class="col-span-6 flex flex-col gap-gutter-sm">
+            <div class="inline-flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">verified</span>
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Your Journey Begins</span>
+            </div>
+            <h2 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              Take the first step towards a world of opportunities.
+            </h2>
+          </div>
+          <div class="col-span-6">
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Parents can easily enquire about available classes, campus facilities, and admission steps directly through our admission team. Share your child&#39;s details below to start a personal conversation on WhatsApp.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="bg-surface text-on-surface rounded-lg p-gutter-xl flex flex-col gap-gutter-md border border-outline-variant/40">
+            <div class="w-12 h-12 rounded-full bg-surface-warm text-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">school</span>
+            </div>
+            <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Quality Education</h3>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Structured, concept-focused instruction that builds strong academic clarity.</p>
+          </article>
+
+          <article class="bg-accent text-on-accent rounded-lg p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="w-12 h-12 rounded-full bg-primary text-on-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">menu_book</span>
+            </div>
+            <h3 class="font-headline text-headline-sm text-on-accent" data-design-text-token="headline-sm">Supportive Learning</h3>
+            <p class="font-body text-body-md text-on-accent/90" data-design-text-token="body-md">Warm, attentive educators who guide every learner at their own pace.</p>
+          </article>
+
+          <article class="bg-primary text-on-primary rounded-lg p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="w-12 h-12 rounded-full bg-primary-container text-accent flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">emoji_events</span>
+            </div>
+            <h3 class="font-headline text-headline-sm text-on-primary" data-design-text-token="headline-sm">Holistic Development</h3>
+            <p class="font-body text-body-md text-on-primary-container" data-design-text-token="body-md">Balanced growth across academics, sports, arts, and strong moral values.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Simple Admission Process (4-Step Horizontal Timeline) -->
+    <section class="bg-surface text-on-surface py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg">
+        <div class="flex flex-col gap-gutter-sm mb-section-sm max-w-xl">
+          <div class="inline-flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">timeline</span>
+            <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">How It Works</span>
+          </div>
+          <h2 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+            Admission made simple.
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-4 gap-gutter-lg relative">
+          <!-- Step 1 -->
+          <article class="bg-surface-warm rounded-lg p-gutter-lg flex flex-col gap-gutter-md border border-outline-variant/40">
+            <div class="flex items-center justify-between">
+              <span class="font-display text-headline-md text-primary tabular-nums" data-design-text-token="headline-md">01</span>
+              <span class="w-10 h-10 rounded-full bg-accent text-on-accent flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit_note</span>
+              </span>
+            </div>
+            <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Fill the Enquiry Form</h3>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Provide basic admission enquiry details.</p>
+          </article>
+
+          <!-- Step 2 -->
+          <article class="bg-surface-warm rounded-lg p-gutter-lg flex flex-col gap-gutter-md border border-outline-variant/40">
+            <div class="flex items-center justify-between">
+              <span class="font-display text-headline-md text-primary tabular-nums" data-design-text-token="headline-md">02</span>
+              <span class="w-10 h-10 rounded-full bg-accent text-on-accent flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+              </span>
+            </div>
+            <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Connect on WhatsApp</h3>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Review and send the prepared enquiry message to the school.</p>
+          </article>
+
+          <!-- Step 3 -->
+          <article class="bg-surface-warm rounded-lg p-gutter-lg flex flex-col gap-gutter-md border border-outline-variant/40">
+            <div class="flex items-center justify-between">
+              <span class="font-display text-headline-md text-primary tabular-nums" data-design-text-token="headline-md">03</span>
+              <span class="w-10 h-10 rounded-full bg-accent text-on-accent flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">forum</span>
+              </span>
+            </div>
+            <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">School Consultation</h3>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Discuss class availability, fees, and admission requirements with the school team.</p>
+          </article>
+
+          <!-- Step 4 -->
+          <article class="bg-surface-warm rounded-lg p-gutter-lg flex flex-col gap-gutter-md border border-outline-variant/40">
+            <div class="flex items-center justify-between">
+              <span class="font-display text-headline-md text-primary tabular-nums" data-design-text-token="headline-md">04</span>
+              <span class="w-10 h-10 rounded-full bg-accent text-on-accent flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">task_alt</span>
+              </span>
+            </div>
+            <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Complete Admission</h3>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Visit the school and complete the official admission formalities.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Admission Enquiry Section -->
+    <section id="enquiry-form" class="bg-surface-warm text-on-surface py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg grid grid-cols-12 gap-gutter-xl items-stretch">
+        <!-- Left Column: Admission Assistance -->
+        <aside class="col-span-5 bg-primary text-on-primary rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-md">
+            <span class="font-label text-label-md text-accent" data-design-text-token="label-md">We&#39;re Here to Help</span>
+            <h2 class="font-headline text-headline-md text-on-primary text-balance" data-design-text-token="headline-md">
+              Let&#39;s begin your child&#39;s journey.
+            </h2>
+            <p class="font-body text-body-sm text-on-primary-container text-pretty" data-design-text-token="body-sm">
+              Have questions about class availability or visiting our campus? Reach our admission desk directly using the details below.
+            </p>
+
+            <div class="flex flex-col gap-gutter-md pt-gutter-sm">
+              <div class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-accent shrink-0" aria-hidden="true">call</span>
+                <div class="flex flex-col">
+                  <span class="font-label text-label-sm text-on-primary-container" data-design-text-token="label-sm">Admission Helpline (Placeholder)</span>
+                  <span class="font-body text-body-sm text-on-primary tabular-nums" data-design-text-token="body-sm">+91 98765 43210</span>
+                </div>
+              </div>
+              <div class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-accent shrink-0" aria-hidden="true">chat</span>
+                <div class="flex flex-col">
+                  <span class="font-label text-label-sm text-on-primary-container" data-design-text-token="label-sm">Official WhatsApp (Placeholder)</span>
+                  <span class="font-body text-body-sm text-on-primary tabular-nums" data-design-text-token="body-sm">+91 98765 43210</span>
+                </div>
+              </div>
+              <div class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-accent shrink-0" aria-hidden="true">mail</span>
+                <div class="flex flex-col">
+                  <span class="font-label text-label-sm text-on-primary-container" data-design-text-token="label-sm">School Email (Placeholder)</span>
+                  <span class="font-body text-body-sm text-on-primary" data-design-text-token="body-sm">admissions@rajpublicschool.edu.in</span>
+                </div>
+              </div>
+              <div class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-accent shrink-0" aria-hidden="true">schedule</span>
+                <div class="flex flex-col">
+                  <span class="font-label text-label-sm text-on-primary-container" data-design-text-token="label-sm">Office Hours (Placeholder)</span>
+                  <span class="font-body text-body-sm text-on-primary" data-design-text-token="body-sm">Mon – Sat, 8:30 AM – 2:30 PM</span>
+                </div>
+              </div>
+              <div class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-accent shrink-0" aria-hidden="true">location_on</span>
+                <div class="flex flex-col">
+                  <span class="font-label text-label-sm text-on-primary-container" data-design-text-token="label-sm">School Address (Placeholder)</span>
+                  <span class="font-body text-body-sm text-on-primary" data-design-text-token="body-sm">Campus Road, Sector 14, City — Pin Code</span>
+                </div>
+              </div>
+            </div>
+
+            <a href="https://wa.me/919876543210?text=Hello%20Raj%20Public%20School%2C%20I%20would%20like%20to%20enquire%20about%20admissions." target="_blank" rel="noopener noreferrer" class="mt-gutter-sm self-start inline-flex items-center gap-gutter-sm bg-accent text-on-accent font-label text-label-md pl-gutter-lg pr-gutter-sm py-gutter-sm rounded-full hover:bg-accent-soft transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Chat on WhatsApp</span>
+              <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-primary text-on-primary" aria-hidden="true">
+                <span class="material-symbols-outlined text-body-sm">chat</span>
+              </span>
+            </a>
+          </div>
+
+          <div class="rounded-lg overflow-hidden border border-on-primary/15">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCwuV16NBJNWhXHpUVSbc3_HB8t9B3UBcIdFDzBkXHVmcLIdvd_gFJgTgVM5pmawO2Ob7WdYldBTncBM9ixmVgIWtaqdqVuxcAOIZ6uk6dnE9WOi22ZHlvG-f9FYKcZZUOQbhTYoP4idgsSFjB5HjqumpPEvMo4bODMavyuPslh-gXUztn4Ejcg7xd76u7VgXg0e-299g_agyYGIZ6_-AsfwWklmD_oXtfi5QARzavDFr0JoQunPfjXe8y4d7Weqw" alt="Raj Public School campus building" class="w-full h-44 object-cover" data-stitch-original-src="0a5864670d38edea===../../images/about_campus_building.jpg">
+          </div>
+        </aside>
+
+        <!-- Right Column: Admission Enquiry Form -->
+        <div class="col-span-7 bg-surface rounded-lg p-gutter-xl border border-outline-variant/40 flex flex-col justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Admission Enquiry Form</h2>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              Fill in the details below to connect with our admission team directly on WhatsApp.
+            </p>
+          </div>
+
+          <form id="admission-form" novalidate class="flex flex-col gap-gutter-md">
+            <div class="grid grid-cols-2 gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="parent-name" class="font-label text-label-md text-on-surface">
+                  Parent / Guardian Name <span class="text-primary">*</span>
+                </label>
+                <input id="parent-name" name="parentName" type="text" required placeholder="Enter full name" class="bg-surface-warm border border-outline-variant/60 rounded px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:outline-none focus:border-accent focus:ring-2 focus:ring-accent">
+                <span id="err-name" class="hidden font-label text-label-sm text-primary" role="alert">Please enter the parent or guardian name.</span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="parent-mobile" class="font-label text-label-md text-on-surface">
+                  Parent / Guardian Mobile Number <span class="text-primary">*</span>
+                </label>
+                <input id="parent-mobile" name="parentMobile" type="tel" required placeholder="10-digit mobile number" class="bg-surface-warm border border-outline-variant/60 rounded px-gutter-md py-gutter-sm font-body text-body-md text-on-surface tabular-nums focus:outline-none focus:border-accent focus:ring-2 focus:ring-accent">
+                <span id="err-mobile" class="hidden font-label text-label-sm text-primary" role="alert">Please enter a valid 10-digit mobile number.</span>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="class-select" class="font-label text-label-md text-on-surface">
+                  Class Seeking Admission <span class="text-primary">*</span>
+                </label>
+                <select id="class-select" name="classSeeking" required class="bg-surface-warm border border-outline-variant/60 rounded px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:outline-none focus:border-accent focus:ring-2 focus:ring-accent">
+                  <option value>Select class (Sample Options)</option>
+                  <option value="Nursery">Nursery</option>
+                  <option value="LKG">LKG</option>
+                  <option value="UKG">UKG</option>
+                  <option value="Class 1">Class 1</option>
+                  <option value="Class 2">Class 2</option>
+                  <option value="Class 3">Class 3</option>
+                  <option value="Class 4">Class 4</option>
+                  <option value="Class 5">Class 5</option>
+                  <option value="Class 6">Class 6</option>
+                  <option value="Class 7">Class 7</option>
+                  <option value="Class 8">Class 8</option>
+                  <option value="Class 9">Class 9</option>
+                  <option value="Class 10">Class 10</option>
+                  <option value="Class 11">Class 11</option>
+                  <option value="Class 12">Class 12</option>
+                </select>
+                <span id="err-class" class="hidden font-label text-label-sm text-primary" role="alert">Please select a class.</span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="session-select" class="font-label text-label-md text-on-surface">
+                  Academic Session <span class="text-primary">*</span>
+                </label>
+                <select id="session-select" name="academicSession" required class="bg-surface-warm border border-outline-variant/60 rounded px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:outline-none focus:border-accent focus:ring-2 focus:ring-accent">
+                  <option value="2027–28">2027–28</option>
+                  <option value="2028–29">2028–29</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="contact-time" class="font-label text-label-md text-on-surface">
+                Preferred Contact Time <span class="text-on-surface-variant">(Optional)</span>
+              </label>
+              <select id="contact-time" name="contactTime" class="bg-surface-warm border border-outline-variant/60 rounded px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:outline-none focus:border-accent focus:ring-2 focus:ring-accent">
+                <option value="Anytime during school hours">Anytime during school hours</option>
+                <option value="Morning (9:00 AM – 12:00 PM)">Morning (9:00 AM – 12:00 PM)</option>
+                <option value="Afternoon (12:00 PM – 2:30 PM)">Afternoon (12:00 PM – 2:30 PM)</option>
+              </select>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="additional-questions" class="font-label text-label-md text-on-surface">
+                Additional Questions <span class="text-on-surface-variant">(Optional)</span>
+              </label>
+              <textarea id="additional-questions" name="additionalQuestions" rows="3" placeholder="Share any questions regarding school transport, campus visit, or curriculum..." class="bg-surface-warm border border-outline-variant/60 rounded px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:outline-none focus:border-accent focus:ring-2 focus:ring-accent"></textarea>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs pt-gutter-xs">
+              <label class="inline-flex items-start gap-gutter-sm cursor-pointer">
+                <input id="consent-checkbox" type="checkbox" required class="mt-1 rounded-sm border-outline-variant text-primary focus:ring-accent">
+                <span class="font-body text-body-sm text-on-surface-variant">
+                  I agree to share these enquiry details with Raj Public School through WhatsApp. <span class="text-primary">*</span>
+                </span>
+              </label>
+              <span id="err-consent" class="hidden font-label text-label-sm text-primary" role="alert">Please confirm consent before opening WhatsApp.</span>
+            </div>
+
+            <button type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-accent text-on-accent font-label text-label-lg px-gutter-xl py-gutter-md rounded-full transition-colors duration-state-change hover:bg-accent-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg">Send Admission Enquiry on WhatsApp</span>
+            </button>
+
+            <div id="whatsapp-status" class="hidden bg-surface-warm border border-primary/30 rounded-lg p-gutter-md font-label text-label-md text-primary" role="status" aria-live="polite">
+              Your enquiry is ready. Please review and send the message in WhatsApp.
+            </div>
+
+            <p class="font-body text-body-sm text-on-surface-variant text-center" data-design-text-token="body-sm">
+              Your enquiry details are not stored on this website. WhatsApp will open with a prepared message for you to review and send.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Admission Information Cards -->
+    <section class="bg-surface text-on-surface py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg">
+        <div class="flex flex-col gap-gutter-sm mb-section-sm max-w-2xl">
+          <div class="inline-flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">info</span>
+            <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Useful Information</span>
+          </div>
+          <h2 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+            Everything you need to get started.
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="bg-surface-warm text-on-surface rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg border border-outline-variant/40">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="w-12 h-12 rounded-full bg-surface text-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">fact_check</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Admission Eligibility</h3>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Age criteria and grade-level placement guidelines are shared directly by our admission team based on the academic session.
+              </p>
+            </div>
+            <a href="https://wa.me/919876543210?text=Hello%20Raj%20Public%20School%2C%20please%20share%20admission%20eligibility%20details." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-primary hover:underline">
+              <span>Ask on WhatsApp</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <article class="bg-accent text-on-accent rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="w-12 h-12 rounded-full bg-primary text-on-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">description</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-on-accent" data-design-text-token="headline-sm">Required Documents</h3>
+              <p class="font-body text-body-md text-on-accent/90" data-design-text-token="body-md">
+                Our office provides the exact checklist of documents needed at the time of school visit and official admission formalities.
+              </p>
+            </div>
+            <a href="https://wa.me/919876543210?text=Hello%20Raj%20Public%20School%2C%20please%20share%20the%20required%20documents%20checklist." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-on-accent hover:underline">
+              <span>Ask on WhatsApp</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <article class="bg-primary text-on-primary rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="w-12 h-12 rounded-full bg-primary-container text-accent flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">payments</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-on-primary" data-design-text-token="headline-sm">Fee Information</h3>
+              <p class="font-body text-body-md text-on-primary-container" data-design-text-token="body-md">
+                Connect with our admission desk on WhatsApp to receive the verified fee structure for your child&#39;s class.
+              </p>
+            </div>
+            <a href="https://wa.me/919876543210?text=Hello%20Raj%20Public%20School%2C%20please%20share%20the%20fee%20structure%20details." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-accent hover:underline">
+              <span>Ask on WhatsApp</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Frequently Asked Questions -->
+    <section class="bg-surface-warm text-on-surface py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg grid grid-cols-12 gap-gutter-xl items-start">
+        <div class="col-span-5 flex flex-col items-start gap-gutter-md">
+          <div class="inline-flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">help</span>
+            <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Have Questions?</span>
+          </div>
+          <h2 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+            We&#39;re here to make things easier.
+          </h2>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Find quick answers to common admission questions, or message our team directly for guidance.
+          </p>
+          <a href="https://wa.me/919876543210?text=Hello%20Raj%20Public%20School%2C%20I%20have%20a%20question%20about%20admissions." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm bg-primary text-on-primary font-label text-label-lg pl-gutter-lg pr-gutter-sm py-gutter-sm rounded-full hover:bg-primary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Message on WhatsApp</span>
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-accent text-on-accent" aria-hidden="true">
+              <span class="material-symbols-outlined text-body-md">chat</span>
+            </span>
+          </a>
+        </div>
+
+        <div class="col-span-7 flex flex-col gap-gutter-sm" id="faq-accordion">
+          <div class="faq-item bg-surface rounded-lg border border-outline-variant/40 overflow-hidden">
+            <button type="button" aria-expanded="true" class="faq-trigger w-full px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md text-left">
+              <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">How can I enquire about admission?</span>
+              <span class="faq-icon material-symbols-outlined text-title-lg text-primary shrink-0" aria-hidden="true">remove</span>
+            </button>
+            <div class="faq-panel px-gutter-lg pb-gutter-md font-body text-body-sm text-on-surface-variant">
+              Fill out the Admission Enquiry Form on this page and click &#34;Send Admission Enquiry on WhatsApp&#34; to open a prepared message with our admission team.
+            </div>
+          </div>
+
+          <div class="faq-item bg-surface rounded-lg border border-outline-variant/40 overflow-hidden">
+            <button type="button" aria-expanded="false" class="faq-trigger w-full px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md text-left">
+              <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Which classes are available for admission?</span>
+              <span class="faq-icon material-symbols-outlined text-title-lg text-primary shrink-0" aria-hidden="true">add</span>
+            </button>
+            <div class="faq-panel hidden px-gutter-lg pb-gutter-md font-body text-body-sm text-on-surface-variant">
+              Class availability depends on the academic session and seat openings. Please contact our admission desk on WhatsApp to confirm availability for your preferred grade.
+            </div>
+          </div>
+
+          <div class="faq-item bg-surface rounded-lg border border-outline-variant/40 overflow-hidden">
+            <button type="button" aria-expanded="false" class="faq-trigger w-full px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md text-left">
+              <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">What documents are required?</span>
+              <span class="faq-icon material-symbols-outlined text-title-lg text-primary shrink-0" aria-hidden="true">add</span>
+            </button>
+            <div class="faq-panel hidden px-gutter-lg pb-gutter-md font-body text-body-sm text-on-surface-variant">
+              The verified list of required documents is shared during your school consultation once your enquiry is received.
+            </div>
+          </div>
+
+          <div class="faq-item bg-surface rounded-lg border border-outline-variant/40 overflow-hidden">
+            <button type="button" aria-expanded="false" class="faq-trigger w-full px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md text-left">
+              <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">How can I get information about school fees?</span>
+              <span class="faq-icon material-symbols-outlined text-title-lg text-primary shrink-0" aria-hidden="true">add</span>
+            </button>
+            <div class="faq-panel hidden px-gutter-lg pb-gutter-md font-body text-body-sm text-on-surface-variant">
+              Our admission team shares the official fee structure directly via WhatsApp or during your campus visit.
+            </div>
+          </div>
+
+          <div class="faq-item bg-surface rounded-lg border border-outline-variant/40 overflow-hidden">
+            <button type="button" aria-expanded="false" class="faq-trigger w-full px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md text-left">
+              <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Can I visit the school before admission?</span>
+              <span class="faq-icon material-symbols-outlined text-title-lg text-primary shrink-0" aria-hidden="true">add</span>
+            </button>
+            <div class="faq-panel hidden px-gutter-lg pb-gutter-md font-body text-body-sm text-on-surface-variant">
+              Yes, parents are welcome to schedule a campus visit through our WhatsApp enquiry desk during school office hours.
+            </div>
+          </div>
+
+          <div class="faq-item bg-surface rounded-lg border border-outline-variant/40 overflow-hidden">
+            <button type="button" aria-expanded="false" class="faq-trigger w-full px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md text-left">
+              <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Does submitting an enquiry confirm admission?</span>
+              <span class="faq-icon material-symbols-outlined text-title-lg text-primary shrink-0" aria-hidden="true">add</span>
+            </button>
+            <div class="faq-panel hidden px-gutter-lg pb-gutter-md font-body text-body-sm text-on-surface-variant">
+              No. Submitting an enquiry does not guarantee or confirm admission. Official admission is completed only after consultation, document verification, and school formalities.
+            </div>
+          </div>
+
+          <div class="faq-item bg-surface rounded-lg border border-outline-variant/40 overflow-hidden">
+            <button type="button" aria-expanded="false" class="faq-trigger w-full px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md text-left">
+              <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">How can I contact the admission team?</span>
+              <span class="faq-icon material-symbols-outlined text-title-lg text-primary shrink-0" aria-hidden="true">add</span>
+            </button>
+            <div class="faq-panel hidden px-gutter-lg pb-gutter-md font-body text-body-sm text-on-surface-variant">
+              You can reach us on WhatsApp, call our admission helpline, or visit the school office during working hours.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final Admission CTA -->
+    <section class="relative bg-primary text-on-primary py-section-lg overflow-hidden">
+      <svg class="absolute -left-24 -top-24 w-96 h-96 text-accent/10 pointer-events-none" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+        <circle cx="100" cy="100" r="88" stroke="currentColor" stroke-width="1"></circle>
+        <circle cx="100" cy="100" r="64" stroke="currentColor" stroke-width="1"></circle>
+      </svg>
+
+      <div class="relative max-w-[1200px] mx-auto px-gutter-lg grid grid-cols-12 gap-gutter-xl items-center">
+        <div class="col-span-7 flex flex-col items-start gap-gutter-lg">
+          <h2 class="font-headline text-headline-lg text-on-primary text-balance" data-design-text-token="headline-lg">
+            Every great journey begins with a single step.
+          </h2>
+          <p class="font-body text-body-lg text-on-primary-container max-w-xl text-pretty" data-design-text-token="body-lg">
+            Connect with Raj Public School and discover the possibilities for your child&#39;s education.
+          </p>
+          <div class="flex flex-wrap items-center gap-gutter-md">
+            <a href="#enquiry-form" class="inline-flex items-center gap-gutter-sm bg-accent text-on-accent font-label text-label-lg pl-gutter-lg pr-gutter-sm py-gutter-sm rounded-full hover:bg-accent-soft transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Start Admission Enquiry</span>
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary text-on-primary" aria-hidden="true">
+                <span class="material-symbols-outlined text-body-md">keyboard_double_arrow_right</span>
+              </span>
+            </a>
+
+            <a href="contact.html" class="inline-flex items-center gap-gutter-sm bg-primary-container text-on-primary border border-on-primary/25 font-label text-label-lg px-gutter-lg py-gutter-md rounded-full hover:bg-primary transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Contact Our School</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-span-5">
+          <div class="rounded-lg overflow-hidden border border-on-primary/15">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDa4v5yWxoPnw348bK3RUqKrKb98_oYMZxp8AE9lSesYDdZqsTbx7ZAa4qXhlsa68l-GMDhi-TJzc_LXdE6ff_gIGRlbXxZuUbfrMdAVeNP09UzhJvESKRNnoHpFI5lcBK_NZXXklJETof7JCj1hRtCuR81DSZF5MtYTz6dRQzjDpki_bHg6c_FWlu4gT9oHMzxpLL2ftL8Wp2aOXex0BsrZTB4LNQeh0zI6tXSFp-hbnSQKZT26D16vBP9_t9X" alt="Smiling Raj Public School student" class="w-full h-80 object-cover object-top" data-stitch-original-src="c5d762a6b52b1d63===../../images/cta_student_portrait.jpg">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Deep Forest Teal Footer (Exact Match to Homepage) -->
+  <footer class="bg-primary text-on-primary border-t border-on-primary/15 pt-section-lg pb-gutter-xl">
+    <div class="max-w-[1200px] mx-auto px-gutter-lg">
+      <div class="grid grid-cols-12 gap-gutter-xl pb-section-sm">
+        <div class="col-span-4 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-10 h-10 rounded-full bg-accent text-on-accent flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3L4 7v5c0 5.25 3.4 9.74 8 11 4.6-1.26 8-5.75 8-11V7l-8-4z"></path>
+                <path d="M9 12l2 2 4-4"></path>
+              </svg>
+            </div>
+            <span class="font-headline text-title-lg text-on-primary" data-design-text-token="title-lg">Raj Public School</span>
+          </div>
+          <p class="font-body text-body-sm text-on-primary-container max-w-xs" data-design-text-token="body-sm">
+            Inspiring young minds through quality education, strong values, and holistic student development.
+          </p>
+        </div>
+
+        <div class="col-span-2 flex flex-col gap-gutter-sm">
+          <h3 class="font-headline text-title-md text-on-primary mb-gutter-xs" data-design-text-token="title-md">School</h3>
+          <a href="index.html" class="font-body text-body-sm text-on-primary-container hover:text-accent" data-design-text-token="body-sm">Home</a>
+          <a href="about.html" class="font-body text-body-sm text-on-primary-container hover:text-accent" data-design-text-token="body-sm">About Us</a>
+          <a href="teachers.html" class="font-body text-body-sm text-on-primary-container hover:text-accent" data-design-text-token="body-sm">Teachers</a>
+          <a href="events.html" class="font-body text-body-sm text-on-primary-container hover:text-accent" data-design-text-token="body-sm">Events</a>
+        </div>
+
+        <div class="col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-headline text-title-md text-on-primary mb-gutter-xs" data-design-text-token="title-md">Admissions</h3>
+          <a href="admission.html" class="font-body text-body-sm text-accent" data-design-text-token="body-sm">Admission</a>
+          <a href="contact.html" class="font-body text-body-sm text-on-primary-container hover:text-accent" data-design-text-token="body-sm">Contact</a>
+          <a href="https://wa.me/919876543210?text=Hello%20Raj%20Public%20School%2C%20I%20would%20like%20to%20enquire%20about%20admissions." target="_blank" rel="noopener noreferrer" class="font-body text-body-sm text-accent hover:underline" data-design-text-token="body-sm">WhatsApp Enquiry</a>
+        </div>
+
+        <div class="col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-headline text-title-md text-on-primary mb-gutter-xs" data-design-text-token="title-md">Contact Info</h3>
+          <p class="font-body text-body-sm text-on-primary-container" data-design-text-token="body-sm">Campus Road, Sector 14, City — Pin Code (Address Placeholder)</p>
+          <p class="font-body text-body-sm text-on-primary-container tabular-nums" data-design-text-token="body-sm">+91 98765 43210</p>
+          <a href="mailto:admissions@rajpublicschool.edu.in" class="font-body text-body-sm text-on-primary-container hover:text-accent" data-design-text-token="body-sm">admissions@rajpublicschool.edu.in</a>
+          <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+            <a href="#facebook" aria-label="Facebook" class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center hover:bg-accent hover:text-on-accent transition-colors duration-state-change">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"></path></svg>
+            </a>
+            <a href="#instagram" aria-label="Instagram" class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center hover:bg-accent hover:text-on-accent transition-colors duration-state-change">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"></path></svg>
+            </a>
+            <a href="#youtube" aria-label="YouTube" class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center hover:bg-accent hover:text-on-accent transition-colors duration-state-change">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.58 7.19c-.23-.86-.91-1.54-1.77-1.77C18.25 5 12 5 12 5s-6.25 0-7.81.42c-.86.23-1.54.91-1.77 1.77C2 8.75 2 12 2 12s0 3.25.42 4.81c.23.86.91 1.54 1.77 1.77C5.75 19 12 19 12 19s6.25 0 7.81-.42c.86-.23 1.54-.91 1.77-1.77C22 15.25 22 12 22 12s0-3.25-.42-4.81zM10 15V9l5.2 3-5.2 3z"></path></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="border-t border-on-primary/15 pt-gutter-lg flex items-center justify-between">
+        <p class="font-body text-body-sm text-on-primary-container" data-design-text-token="body-sm">© 2026 Raj Public School (RPS). All rights reserved.</p>
+        <p class="font-body text-body-sm text-on-primary-container" data-design-text-token="body-sm">Education • Excellence • Values</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var OFFICIAL_WHATSAPP_NUMBER = '919876543210';
+
+      var form = document.getElementById('admission-form');
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var nameEl = document.getElementById('parent-name');
+          var mobileEl = document.getElementById('parent-mobile');
+          var classEl = document.getElementById('class-select');
+          var sessionEl = document.getElementById('session-select');
+          var timeEl = document.getElementById('contact-time');
+          var notesEl = document.getElementById('additional-questions');
+          var consentEl = document.getElementById('consent-checkbox');
+          var statusEl = document.getElementById('whatsapp-status');
+
+          var valid = true;
+          var nameVal = (nameEl.value || '').trim();
+          var mobileVal = (mobileEl.value || '').replace(/\D/g, '');
+          var classVal = classEl.value;
+          var sessionVal = sessionEl.value;
+          var timeVal = timeEl.value || 'Anytime';
+          var notesVal = (notesEl.value || '').trim() || 'None';
+
+          document.getElementById('err-name').classList.toggle('hidden', !!nameVal);
+          if (!nameVal) valid = false;
+
+          var mobileOk = mobileVal.length >= 10;
+          document.getElementById('err-mobile').classList.toggle('hidden', mobileOk);
+          if (!mobileOk) valid = false;
+
+          document.getElementById('err-class').classList.toggle('hidden', !!classVal);
+          if (!classVal) valid = false;
+
+          document.getElementById('err-consent').classList.toggle('hidden', consentEl.checked);
+          if (!consentEl.checked) valid = false;
+
+          if (!valid) return;
+
+          var message =
+            'Hello Raj Public School,\n' +
+            'I would like to enquire about admission.\n\n' +
+            'ADMISSION ENQUIRY\n' +
+            'Parent / Guardian Name: ' + nameVal + '\n' +
+            'Contact Number: ' + mobileVal + '\n' +
+            'Class Seeking Admission: ' + classVal + '\n' +
+            'Academic Session: ' + sessionVal + '\n' +
+            'Preferred Contact Time: ' + timeVal + '\n' +
+            'Additional Questions: ' + notesVal + '\n\n' +
+            'Please share the admission process and fee details.\nThank you.';
+
+          var url = 'https://wa.me/' + OFFICIAL_WHATSAPP_NUMBER + '?text=' + encodeURIComponent(message);
+          statusEl.classList.remove('hidden');
+          window.open(url, '_blank', 'noopener,noreferrer');
+        });
+      }
+
+      var triggers = document.querySelectorAll('.faq-trigger');
+      triggers.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var item = btn.closest('.faq-item');
+          var panel = item.querySelector('.faq-panel');
+          var icon = item.querySelector('.faq-icon');
+          var isOpen = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+          panel.classList.toggle('hidden', isOpen);
+          icon.textContent = isOpen ? 'add' : 'remove';
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,800 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — RPS | Raj Public School</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="eaf060b851ece29c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-forest-teal': '#092F30',
+        'fresh-lime-green': '#ADF078',
+        'warm-cream': '#F5F5EB',
+        'dark-teal': '#102D2B',
+        'primary': '#092F30',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#113637',
+        'on-primary-container': '#C5E9EA',
+        'accent': '#ADF078',
+        'on-accent': '#092F30',
+        'accent-soft': '#CFFFA7',
+        'surface': '#FFFFFF',
+        'on-surface': '#102D2B',
+        'surface-warm': '#F5F5EB',
+        'on-surface-warm': '#102D2B',
+        'surface-container-low': '#F1F1E7',
+        'surface-container': '#E3E3D9',
+        'on-surface-variant': '#414848',
+        'outline': '#717878',
+        'outline-variant': '#C1C8C8',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'headline-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-sm': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+    }
+    .hero-scrim {
+      background: linear-gradient(90deg, #092F30 0%, #092F30 42%, rgba(9, 47, 48, 0.85) 62%, rgba(9, 47, 48, 0.25) 100%);
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-surface text-on-surface font-body antialiased overflow-x-hidden">
+
+  <!-- Top Announcement Bar -->
+  <div class="bg-accent text-on-accent border-b border-primary/10">
+    <div class="max-w-[1200px] mx-auto px-gutter-lg py-gutter-sm flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-xl">
+        <span class="inline-flex items-center gap-gutter-sm font-label text-label-md" data-design-text-token="label-md">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">campaign</span>
+          Admissions Open 2027–28
+        </span>
+        <a href="mailto:admissions@rajpublicschool.edu.in" class="inline-flex items-center gap-gutter-sm font-label text-label-md hover:underline" data-design-text-token="label-md">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">mail</span>
+          admissions@rajpublicschool.edu.in
+        </a>
+      </div>
+      <div class="flex items-center gap-gutter-md">
+        <span class="font-label text-label-md" data-design-text-token="label-md">Follow Us —</span>
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#facebook" aria-label="Facebook" class="inline-flex items-center justify-center w-7 h-7 rounded-full text-on-accent hover:bg-primary/10 transition-colors duration-state-change">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"></path></svg>
+          </a>
+          <a href="#instagram" aria-label="Instagram" class="inline-flex items-center justify-center w-7 h-7 rounded-full text-on-accent hover:bg-primary/10 transition-colors duration-state-change">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"></path></svg>
+          </a>
+          <a href="#youtube" aria-label="YouTube" class="inline-flex items-center justify-center w-7 h-7 rounded-full text-on-accent hover:bg-primary/10 transition-colors duration-state-change">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.58 7.19c-.23-.86-.91-1.54-1.77-1.77C18.25 5 12 5 12 5s-6.25 0-7.81.42c-.86.23-1.54.91-1.77 1.77C2 8.75 2 12 2 12s0 3.25.42 4.81c.23.86.91 1.54 1.77 1.77C5.75 19 12 19 12 19s6.25 0 7.81-.42c.86-.23 1.54-.91 1.77-1.77C22 15.25 22 12 22 12s0-3.25-.42-4.81zM10 15V9l5.2 3-5.2 3z"></path></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Main Navigation Header (Shell Parity) -->
+  <header class="sticky top-0 z-40 bg-primary text-on-primary border-b border-on-primary/10">
+    <div class="max-w-[1200px] mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-lg">
+      <a href="index.html" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-sm">
+        <div class="w-10 h-10 rounded-full bg-accent text-on-accent flex items-center justify-center shrink-0" aria-hidden="true">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3L4 7v5c0 5.25 3.4 9.74 8 11 4.6-1.26 8-5.75 8-11V7l-8-4z"></path>
+            <path d="M9 12l2 2 4-4"></path>
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md text-on-primary leading-none" data-design-text-token="title-md">Raj Public School</span>
+          <span class="font-label text-label-sm text-accent tracking-wider uppercase" data-design-text-token="label-sm">RPS • Campus</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation" class="flex items-center gap-gutter-xl">
+        <a href="index.html" class="font-label text-label-lg text-on-primary/90 hover:text-accent transition-colors duration-state-change" data-design-text-token="label-lg">Home</a>
+        <a href="about.html" class="font-label text-label-lg text-on-primary/90 hover:text-accent transition-colors duration-state-change" data-design-text-token="label-lg">About Us</a>
+        <a href="teachers.html" class="font-label text-label-lg text-on-primary/90 hover:text-accent transition-colors duration-state-change" data-design-text-token="label-lg">Teachers</a>
+        <a href="events.html" class="font-label text-label-lg text-on-primary/90 hover:text-accent transition-colors duration-state-change" data-design-text-token="label-lg">Events</a>
+        <a href="admission.html" class="font-label text-label-lg text-on-primary/90 hover:text-accent transition-colors duration-state-change" data-design-text-token="label-lg">Admission</a>
+        <a href="contact.html" aria-current="page" class="font-label text-label-lg text-accent transition-colors duration-state-change" data-design-text-token="label-lg">Contact</a>
+      </nav>
+
+      <a href="admission.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center gap-gutter-sm bg-accent text-on-accent font-label text-label-lg pl-gutter-lg pr-gutter-sm py-gutter-sm rounded-full transition-colors duration-state-change ease-state-change hover:bg-accent-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-on-primary">
+        <span data-design-text-token="label-lg">Apply Now</span>
+        <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary text-on-primary" aria-hidden="true">
+          <span class="material-symbols-outlined text-body-md">keyboard_double_arrow_right</span>
+        </span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Contact Page Hero (~400px tall) -->
+    <section class="relative bg-primary text-on-primary overflow-hidden">
+      <div class="absolute inset-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBi1mcLs17pWeOe1xWu9G_8HDW9I6DIheITfORD5S0tEUlqrMY-W-dufvYx3JC_soj1upmZEvAuU-LKoTGwWc2d5sje1pGqi7nkY_wP2jZmdv0sm1Qp6u07UjMyofXCSEx8A_jpjM0kLkku7wyCLmVpA_1PB7CT9CrkTteK8B2I11tSATlOq5GJkFVc-9ahj4kfSe1IYC-7sbbYxiLV94315v8aM2ghpgF3wgttU6lklrux-gHuHIya6T-jtYdfqV0" alt="Welcoming reception and entrance of Raj Public School" class="w-full h-full object-cover object-right" data-stitch-original-src="f42167f360f7c165===../../images/contact_hero_reception.jpg">
+        <div class="absolute inset-0 hero-scrim"></div>
+      </div>
+
+      <div class="relative max-w-[1200px] mx-auto px-gutter-lg min-h-[400px] py-section-sm flex items-center">
+        <div class="max-w-2xl flex flex-col items-start gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <nav aria-label="Breadcrumb" class="inline-flex items-center gap-gutter-sm bg-primary-container border border-on-primary/20 px-gutter-md py-gutter-xs rounded-full">
+              <a href="index.html" class="font-label text-label-sm text-on-primary-container hover:text-accent" data-design-text-token="label-sm">Home</a>
+              <span class="font-label text-label-sm text-on-primary-container" aria-hidden="true">/</span>
+              <span class="font-label text-label-sm text-accent" data-design-text-token="label-sm">Contact Us</span>
+            </nav>
+            <span class="font-label text-label-md text-on-primary-container" data-design-text-token="label-md">Let&#39;s Connect</span>
+          </div>
+
+          <h1 class="font-display text-display-lg text-on-primary text-balance" data-design-text-token="display-lg">
+            We&#39;re Here <span class="text-accent">To Help You.</span>
+          </h1>
+
+          <p class="font-body text-body-lg text-on-primary-container max-w-xl text-pretty" data-design-text-token="body-lg">
+            Have questions about admissions, academics, or school life? Our team is here to guide and assist you.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <a href="https://wa.me/919876543210?text=Hello%20Raj%20Public%20School%2C%20I%20would%20like%20to%20connect%20with%20your%20team." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm bg-accent text-on-accent font-label text-label-lg pl-gutter-lg pr-gutter-sm py-gutter-sm rounded-full hover:bg-accent-soft transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Chat on WhatsApp</span>
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary text-on-primary" aria-hidden="true">
+                <span class="material-symbols-outlined text-body-md">chat</span>
+              </span>
+            </a>
+
+            <a href="#contact-details" class="inline-flex items-center gap-gutter-sm bg-primary-container text-on-primary border border-on-primary/25 font-label text-label-lg px-gutter-lg py-gutter-md rounded-full hover:bg-primary transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Explore Contact Details</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Information Cards (4-Column Grid) -->
+    <section class="bg-surface-warm text-on-surface py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg">
+        <div class="flex flex-col gap-gutter-sm mb-section-sm max-w-xl">
+          <div class="inline-flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">support_agent</span>
+            <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Get in Touch</span>
+          </div>
+          <h2 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+            Connecting with us is simple.
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- Card 1: Call Us (White) -->
+          <article class="h-full bg-surface text-on-surface rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg border border-outline-variant/40">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="w-12 h-12 rounded-full bg-surface-warm text-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">call</span>
+              </div>
+              <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Call Us</h3>
+              <p class="font-label text-label-md text-primary tabular-nums" data-design-text-token="label-md">+91 98765 43210</p>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Speak with our school reception during office hours.</p>
+            </div>
+            <a href="tel:+919876543210" class="self-start inline-flex items-center gap-gutter-sm bg-surface-warm text-on-surface font-label text-label-md pl-gutter-md pr-gutter-sm py-gutter-sm rounded-full hover:bg-surface-container transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Call Now</span>
+              <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-primary text-on-primary" aria-hidden="true">
+                <span class="material-symbols-outlined text-body-sm">keyboard_double_arrow_right</span>
+              </span>
+            </a>
+          </article>
+
+          <!-- Card 2: WhatsApp Us (Lime Green) -->
+          <article class="h-full bg-accent text-on-accent rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="w-12 h-12 rounded-full bg-primary text-on-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">chat</span>
+              </div>
+              <h3 class="font-headline text-title-lg text-on-accent" data-design-text-token="title-lg">WhatsApp Us</h3>
+              <p class="font-label text-label-md text-on-accent tabular-nums" data-design-text-token="label-md">+91 98765 43210</p>
+              <p class="font-body text-body-sm text-on-accent/90" data-design-text-token="body-sm">Message our admission and enquiry desk directly.</p>
+            </div>
+            <a href="https://wa.me/919876543210?text=Hello%20Raj%20Public%20School%2C%20I%20have%20an%20enquiry." target="_blank" rel="noopener noreferrer" class="self-start inline-flex items-center gap-gutter-sm bg-primary text-on-primary font-label text-label-md pl-gutter-md pr-gutter-sm py-gutter-sm rounded-full hover:bg-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Start Conversation</span>
+              <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-accent text-on-accent" aria-hidden="true">
+                <span class="material-symbols-outlined text-body-sm">keyboard_double_arrow_right</span>
+              </span>
+            </a>
+          </article>
+
+          <!-- Card 3: Email Us (Deep Forest Teal) -->
+          <article class="h-full bg-primary text-on-primary rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="w-12 h-12 rounded-full bg-primary-container text-accent flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">mail</span>
+              </div>
+              <h3 class="font-headline text-title-lg text-on-primary" data-design-text-token="title-lg">Email Us</h3>
+              <p class="font-label text-label-sm text-accent break-all" data-design-text-token="label-sm">admissions@rajpublicschool.edu.in</p>
+              <p class="font-body text-body-sm text-on-primary-container" data-design-text-token="body-sm">Write to our administrative team for official queries.</p>
+            </div>
+            <a href="mailto:admissions@rajpublicschool.edu.in" class="self-start inline-flex items-center gap-gutter-sm bg-accent text-on-accent font-label text-label-md pl-gutter-md pr-gutter-sm py-gutter-sm rounded-full hover:bg-accent-soft transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Send Email</span>
+              <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-primary text-on-primary" aria-hidden="true">
+                <span class="material-symbols-outlined text-body-sm">keyboard_double_arrow_right</span>
+              </span>
+            </a>
+          </article>
+
+          <!-- Card 4: Visit Our School (White) -->
+          <article class="h-full bg-surface text-on-surface rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg border border-outline-variant/40">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="w-12 h-12 rounded-full bg-surface-warm text-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">location_on</span>
+              </div>
+              <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Visit Our School</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Campus Road, Sector 14, City — Pin Code (Address Placeholder)</p>
+            </div>
+            <a href="https://maps.google.com/?q=Raj+Public+School" target="_blank" rel="noopener noreferrer" class="self-start inline-flex items-center gap-gutter-sm bg-surface-warm text-on-surface font-label text-label-md pl-gutter-md pr-gutter-sm py-gutter-sm rounded-full hover:bg-surface-container transition-colors duration-state-change">
+              <span data-design-text-token="label-md">Get Directions</span>
+              <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-primary text-on-primary" aria-hidden="true">
+                <span class="material-symbols-outlined text-body-sm">keyboard_double_arrow_right</span>
+              </span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Contact Section -->
+    <section id="contact-details" class="bg-surface text-on-surface py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg grid grid-cols-12 gap-gutter-xl items-start">
+        <!-- Left Column: Contact Information -->
+        <div class="col-span-5 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="inline-flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">forum</span>
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">We&#39;d Love to Hear From You</span>
+            </div>
+            <h2 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              Let&#39;s start a conversation.
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Parents and families are welcome to contact Raj Public School for admission enquiries, academic information, scheduled campus visits, and general assistance.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-primary shrink-0" aria-hidden="true">school</span>
+              <div>
+                <span class="font-label text-label-sm text-on-surface-variant block" data-design-text-token="label-sm">School Name</span>
+                <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Raj Public School</span>
+              </div>
+            </div>
+            <div class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-primary shrink-0" aria-hidden="true">location_on</span>
+              <div>
+                <span class="font-label text-label-sm text-on-surface-variant block" data-design-text-token="label-sm">Official Address (Placeholder)</span>
+                <span class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">Campus Road, Sector 14, City — Pin Code</span>
+              </div>
+            </div>
+            <div class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-primary shrink-0" aria-hidden="true">call</span>
+              <div>
+                <span class="font-label text-label-sm text-on-surface-variant block" data-design-text-token="label-sm">Contact Number (Placeholder)</span>
+                <a href="tel:+919876543210" class="font-body text-body-sm text-on-surface tabular-nums hover:underline" data-design-text-token="body-sm">+91 98765 43210</a>
+              </div>
+            </div>
+            <div class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-primary shrink-0" aria-hidden="true">chat</span>
+              <div>
+                <span class="font-label text-label-sm text-on-surface-variant block" data-design-text-token="label-sm">WhatsApp Number (Placeholder)</span>
+                <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" class="font-body text-body-sm text-on-surface tabular-nums hover:underline" data-design-text-token="body-sm">+91 98765 43210</a>
+              </div>
+            </div>
+            <div class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-primary shrink-0" aria-hidden="true">mail</span>
+              <div>
+                <span class="font-label text-label-sm text-on-surface-variant block" data-design-text-token="label-sm">Email Address (Placeholder)</span>
+                <a href="mailto:admissions@rajpublicschool.edu.in" class="font-body text-body-sm text-on-surface hover:underline" data-design-text-token="body-sm">admissions@rajpublicschool.edu.in</a>
+              </div>
+            </div>
+            <div class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-primary shrink-0" aria-hidden="true">schedule</span>
+              <div>
+                <span class="font-label text-label-sm text-on-surface-variant block" data-design-text-token="label-sm">Office Hours (Placeholder)</span>
+                <span class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">Mon – Sat, 8:30 AM – 2:30 PM</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="rounded-lg overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBi1mcLs17pWeOe1xWu9G_8HDW9I6DIheITfORD5S0tEUlqrMY-W-dufvYx3JC_soj1upmZEvAuU-LKoTGwWc2d5sje1pGqi7nkY_wP2jZmdv0sm1Qp6u07UjMyofXCSEx8A_jpjM0kLkku7wyCLmVpA_1PB7CT9CrkTteK8B2I11tSATlOq5GJkFVc-9ahj4kfSe1IYC-7sbbYxiLV94315v8aM2ghpgF3wgttU6lklrux-gHuHIya6T-jtYdfqV0" alt="Raj Public School reception" class="w-full h-48 object-cover" data-stitch-original-src="f42167f360f7c165===../../images/contact_hero_reception.jpg">
+          </div>
+        </div>
+
+        <!-- Right Column: Contact Enquiry Form -->
+        <div id="contact-form-section" class="col-span-7 bg-surface-warm rounded-lg p-gutter-xl border border-outline-variant/40 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Send Us an Enquiry</h2>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              Fill in the details below and connect with our school team directly through WhatsApp.
+            </p>
+          </div>
+
+          <form id="contact-form" novalidate class="flex flex-col gap-gutter-md">
+            <div class="grid grid-cols-2 gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="full-name" class="font-label text-label-md text-on-surface">Full Name <span class="text-primary">*</span></label>
+                <input id="full-name" type="text" required placeholder="Enter your full name" class="bg-surface border border-outline-variant/60 rounded px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:outline-none focus:border-accent focus:ring-2 focus:ring-accent">
+                <span id="err-name" class="hidden font-label text-label-sm text-primary" role="alert">Please enter your full name.</span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="contact-number" class="font-label text-label-md text-on-surface">Contact Number <span class="text-primary">*</span></label>
+                <input id="contact-number" type="tel" required placeholder="10-digit mobile number" class="bg-surface border border-outline-variant/60 rounded px-gutter-md py-gutter-sm font-body text-body-md text-on-surface tabular-nums focus:outline-none focus:border-accent focus:ring-2 focus:ring-accent">
+                <span id="err-mobile" class="hidden font-label text-label-sm text-primary" role="alert">Please enter a valid 10-digit contact number.</span>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="enquiry-type" class="font-label text-label-md text-on-surface">Enquiry Type <span class="text-primary">*</span></label>
+              <select id="enquiry-type" required class="bg-surface border border-outline-variant/60 rounded px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:outline-none focus:border-accent focus:ring-2 focus:ring-accent">
+                <option value>Select enquiry type</option>
+                <option value="Admission Enquiry">Admission Enquiry</option>
+                <option value="Fee Information">Fee Information</option>
+                <option value="Academic Information">Academic Information</option>
+                <option value="School Visit">School Visit</option>
+                <option value="General Enquiry">General Enquiry</option>
+                <option value="Other">Other</option>
+              </select>
+              <span id="err-type" class="hidden font-label text-label-sm text-primary" role="alert">Please select an enquiry type.</span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="your-message" class="font-label text-label-md text-on-surface">Your Message <span class="text-primary">*</span></label>
+              <textarea id="your-message" rows="4" required placeholder="Write your message or question for Raj Public School..." class="bg-surface border border-outline-variant/60 rounded px-gutter-md py-gutter-sm font-body text-body-md text-on-surface focus:outline-none focus:border-accent focus:ring-2 focus:ring-accent"></textarea>
+              <span id="err-msg" class="hidden font-label text-label-sm text-primary" role="alert">Please enter your message.</span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <label class="inline-flex items-start gap-gutter-sm cursor-pointer">
+                <input id="consent-checkbox" type="checkbox" required class="mt-1 rounded-sm border-outline-variant text-primary focus:ring-accent">
+                <span class="font-body text-body-sm text-on-surface-variant">
+                  I agree to share my enquiry details with Raj Public School through WhatsApp. <span class="text-primary">*</span>
+                </span>
+              </label>
+              <span id="err-consent" class="hidden font-label text-label-sm text-primary" role="alert">Please confirm consent before opening WhatsApp.</span>
+            </div>
+
+            <button type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-accent text-on-accent font-label text-label-lg px-gutter-xl py-gutter-md rounded-full hover:bg-accent-soft transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg">Send Message on WhatsApp</span>
+            </button>
+
+            <div id="whatsapp-status" class="hidden bg-surface border border-primary/30 rounded-lg p-gutter-md font-label text-label-md text-primary" role="status" aria-live="polite">
+              Your enquiry is ready. Please review and send the message in WhatsApp.
+            </div>
+
+            <p class="font-body text-body-sm text-on-surface-variant text-center" data-design-text-token="body-sm">
+              Your information is not stored on this website. You can review and send your prepared message through WhatsApp.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- School Location Section -->
+    <section class="bg-surface-warm text-on-surface py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg">
+        <div class="flex flex-col gap-gutter-sm mb-section-sm max-w-xl">
+          <div class="inline-flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">map</span>
+            <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Find Us</span>
+          </div>
+          <h2 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+            Come and visit our campus.
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-12 gap-gutter-lg items-stretch">
+          <!-- Left: Configurable Google Maps Placeholder -->
+          <div class="col-span-7 bg-surface rounded-lg border border-outline-variant/40 overflow-hidden relative min-h-[380px] flex items-center justify-center">
+            <svg class="absolute inset-0 w-full h-full text-outline-variant/30" viewBox="0 0 600 400" fill="none" aria-hidden="true">
+              <path d="M0 100 H600 M0 200 H600 M0 300 H600 M120 0 V400 M260 0 V400 M420 0 V400" stroke="currentColor" stroke-width="1.5"></path>
+              <path d="M80 40 L540 350" stroke="currentColor" stroke-width="4" stroke-linecap="round"></path>
+            </svg>
+            <div class="relative bg-surface-warm border border-outline-variant/50 rounded-lg p-gutter-lg flex flex-col items-center gap-gutter-sm text-center max-w-xs">
+              <div class="w-12 h-12 rounded-full bg-primary text-accent flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">location_on</span>
+              </div>
+              <span class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Raj Public School</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Configurable Google Maps Embed Placeholder — Replace with verified campus coordinates.</span>
+            </div>
+          </div>
+
+          <!-- Right: Deep Forest Teal Location Card -->
+          <div class="col-span-5 bg-primary text-on-primary rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <h3 class="font-headline text-headline-sm text-on-primary" data-design-text-token="headline-sm">Raj Public School</h3>
+              <div class="flex flex-col gap-gutter-sm font-body text-body-sm text-on-primary-container">
+                <p><strong class="text-on-primary">Address:</strong> Campus Road, Sector 14, City — Pin Code (Placeholder)</p>
+                <p><strong class="text-on-primary">Landmark:</strong> Near Central Park / Main Road (Landmark Placeholder)</p>
+                <p><strong class="text-on-primary">Contact:</strong> +91 98765 43210 (Placeholder)</p>
+                <p><strong class="text-on-primary">Office Hours:</strong> Mon – Sat, 8:30 AM – 2:30 PM (Placeholder)</p>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <a href="https://maps.google.com/?q=Raj+Public+School" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm bg-accent text-on-accent font-label text-label-md pl-gutter-lg pr-gutter-sm py-gutter-sm rounded-full hover:bg-accent-soft transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Get Directions</span>
+                <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-primary text-on-primary" aria-hidden="true">
+                  <span class="material-symbols-outlined text-body-sm">directions</span>
+                </span>
+              </a>
+              <a href="#contact-form-section" class="inline-flex items-center gap-gutter-sm bg-primary-container text-on-primary border border-on-primary/25 font-label text-label-md px-gutter-lg py-gutter-sm rounded-full hover:bg-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Contact School</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Office Hours Section -->
+    <section class="bg-surface text-on-surface py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg grid grid-cols-12 gap-gutter-xl items-center">
+        <div class="col-span-5 flex flex-col gap-gutter-sm">
+          <div class="inline-flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">schedule</span>
+            <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Office Hours • Placeholders</span>
+          </div>
+          <h2 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+            We&#39;re available to assist you.
+          </h2>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Please confirm office availability via phone or WhatsApp before planning your campus visit.
+          </p>
+        </div>
+
+        <div class="col-span-7 bg-surface-warm rounded-lg p-gutter-xl border border-outline-variant/40 flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between border-b border-outline-variant/40 pb-gutter-sm">
+            <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Monday to Friday</span>
+            <span class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">8:30 AM – 2:30 PM (Placeholder)</span>
+          </div>
+          <div class="flex items-center justify-between border-b border-outline-variant/40 pb-gutter-sm">
+            <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Saturday</span>
+            <span class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">9:00 AM – 1:00 PM (Placeholder)</span>
+          </div>
+          <div class="flex items-center justify-between border-b border-outline-variant/40 pb-gutter-sm">
+            <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Sunday</span>
+            <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Closed (Placeholder)</span>
+          </div>
+          <div class="flex items-center justify-between border-b border-outline-variant/40 pb-gutter-sm">
+            <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Admission Office Timings</span>
+            <span class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">9:00 AM – 2:00 PM (Placeholder)</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Holiday Availability</span>
+            <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Closed on Public Holidays (Placeholder)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Frequently Asked Questions -->
+    <section class="bg-surface-warm text-on-surface py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg grid grid-cols-12 gap-gutter-xl items-start">
+        <div class="col-span-5 flex flex-col items-start gap-gutter-md">
+          <div class="inline-flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">help</span>
+            <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Quick Answers</span>
+          </div>
+          <h2 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+            How can we help?
+          </h2>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Browse quick answers to common parent enquiries, or message our team directly on WhatsApp.
+          </p>
+          <a href="https://wa.me/919876543210?text=Hello%20Raj%20Public%20School%2C%20I%20have%20a%20question." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm bg-primary text-on-primary font-label text-label-lg pl-gutter-lg pr-gutter-sm py-gutter-sm rounded-full hover:bg-primary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Message on WhatsApp</span>
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-accent text-on-accent" aria-hidden="true">
+              <span class="material-symbols-outlined text-body-md">chat</span>
+            </span>
+          </a>
+        </div>
+
+        <div class="col-span-7 flex flex-col gap-gutter-sm" id="faq-accordion">
+          <div class="faq-item bg-surface rounded-lg border border-outline-variant/40 overflow-hidden">
+            <button type="button" aria-expanded="true" class="faq-trigger w-full px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md text-left">
+              <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">How can I contact Raj Public School?</span>
+              <span class="faq-icon material-symbols-outlined text-title-lg text-primary shrink-0" aria-hidden="true">remove</span>
+            </button>
+            <div class="faq-panel px-gutter-lg pb-gutter-md font-body text-body-sm text-on-surface-variant">
+              You can contact us via WhatsApp, phone call, email, or by submitting the enquiry form on this page.
+            </div>
+          </div>
+
+          <div class="faq-item bg-surface rounded-lg border border-outline-variant/40 overflow-hidden">
+            <button type="button" aria-expanded="false" class="faq-trigger w-full px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md text-left">
+              <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">How can I enquire about admission?</span>
+              <span class="faq-icon material-symbols-outlined text-title-lg text-primary shrink-0" aria-hidden="true">add</span>
+            </button>
+            <div class="faq-panel hidden px-gutter-lg pb-gutter-md font-body text-body-sm text-on-surface-variant">
+              Visit our dedicated Admission page or select &#34;Admission Enquiry&#34; in the form above to connect directly with our admission desk on WhatsApp.
+            </div>
+          </div>
+
+          <div class="faq-item bg-surface rounded-lg border border-outline-variant/40 overflow-hidden">
+            <button type="button" aria-expanded="false" class="faq-trigger w-full px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md text-left">
+              <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Can I visit the school campus?</span>
+              <span class="faq-icon material-symbols-outlined text-title-lg text-primary shrink-0" aria-hidden="true">add</span>
+            </button>
+            <div class="faq-panel hidden px-gutter-lg pb-gutter-md font-body text-body-sm text-on-surface-variant">
+              Yes, parents are welcome to schedule a campus visit by contacting us on WhatsApp or calling our office during working hours.
+            </div>
+          </div>
+
+          <div class="faq-item bg-surface rounded-lg border border-outline-variant/40 overflow-hidden">
+            <button type="button" aria-expanded="false" class="faq-trigger w-full px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md text-left">
+              <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">How can I get information about school fees?</span>
+              <span class="faq-icon material-symbols-outlined text-title-lg text-primary shrink-0" aria-hidden="true">add</span>
+            </button>
+            <div class="faq-panel hidden px-gutter-lg pb-gutter-md font-body text-body-sm text-on-surface-variant">
+              Our admission office shares verified fee details directly on WhatsApp or during an in-person consultation.
+            </div>
+          </div>
+
+          <div class="faq-item bg-surface rounded-lg border border-outline-variant/40 overflow-hidden">
+            <button type="button" aria-expanded="false" class="faq-trigger w-full px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md text-left">
+              <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Where is the school located?</span>
+              <span class="faq-icon material-symbols-outlined text-title-lg text-primary shrink-0" aria-hidden="true">add</span>
+            </button>
+            <div class="faq-panel hidden px-gutter-lg pb-gutter-md font-body text-body-sm text-on-surface-variant">
+              Our campus address placeholder is listed in the Location section above, with a Get Directions link that opens Google Maps.
+            </div>
+          </div>
+
+          <div class="faq-item bg-surface rounded-lg border border-outline-variant/40 overflow-hidden">
+            <button type="button" aria-expanded="false" class="faq-trigger w-full px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md text-left">
+              <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">How can I contact the school administration?</span>
+              <span class="faq-icon material-symbols-outlined text-title-lg text-primary shrink-0" aria-hidden="true">add</span>
+            </button>
+            <div class="faq-panel hidden px-gutter-lg pb-gutter-md font-body text-body-sm text-on-surface-variant">
+              You can reach the administration via our official email address, phone helpline, or WhatsApp desk during office hours.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final Contact CTA -->
+    <section class="relative bg-primary text-on-primary py-section-lg overflow-hidden">
+      <svg class="absolute -left-24 -top-24 w-96 h-96 text-accent/10 pointer-events-none" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+        <circle cx="100" cy="100" r="88" stroke="currentColor" stroke-width="1"></circle>
+        <circle cx="100" cy="100" r="64" stroke="currentColor" stroke-width="1"></circle>
+      </svg>
+
+      <div class="relative max-w-[1200px] mx-auto px-gutter-lg grid grid-cols-12 gap-gutter-xl items-center">
+        <div class="col-span-7 flex flex-col items-start gap-gutter-lg">
+          <div class="inline-flex items-center gap-gutter-sm bg-primary-container border border-on-primary/20 px-gutter-md py-gutter-xs rounded-full">
+            <span class="w-2 h-2 rounded-full bg-accent" aria-hidden="true"></span>
+            <span class="font-label text-label-md text-on-primary" data-design-text-token="label-md">Your Journey Starts Here</span>
+          </div>
+          <h2 class="font-headline text-headline-lg text-on-primary text-balance" data-design-text-token="headline-lg">
+            Great futures begin with a conversation.
+          </h2>
+          <p class="font-body text-body-lg text-on-primary-container max-w-xl text-pretty" data-design-text-token="body-lg">
+            Connect with Raj Public School and take the first step towards your child&#39;s educational journey.
+          </p>
+          <div class="flex flex-wrap items-center gap-gutter-md">
+            <a href="https://wa.me/919876543210?text=Hello%20Raj%20Public%20School%2C%20I%20would%20like%20to%20enquire%20about%20admissions." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm bg-accent text-on-accent font-label text-label-lg pl-gutter-lg pr-gutter-sm py-gutter-sm rounded-full hover:bg-accent-soft transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Enquire on WhatsApp</span>
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary text-on-primary" aria-hidden="true">
+                <span class="material-symbols-outlined text-body-md">chat</span>
+              </span>
+            </a>
+
+            <a href="admission.html" class="inline-flex items-center gap-gutter-sm bg-primary-container text-on-primary border border-on-primary/25 font-label text-label-lg px-gutter-lg py-gutter-md rounded-full hover:bg-primary transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Apply for Admission</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-span-5">
+          <div class="rounded-lg overflow-hidden border border-on-primary/15">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDHLClTldDCVmOnxO735IX83pT-qHdKBuUMd6kBHIKLQD_naL6yB5Eymga6xnkY6Trijb4nzLQfIn8KRAAZgYSlbW6QRP13VBuWHHOjHsbKxhuFUskd1gsD8Vdns9WXYOGISkWeQKLVemp4k4ZtWe8Xkw0Ts-9LKEYkk0FlOzmfCe5zyROiJAXhtoxn3ZqCigvVAPK0Qc50VcFRoytZSvKoVPuIKTPtjpdBJKuJzsUGvg3hX-L1ipN8JQlv-EQ" alt="Smiling Indian school students and teachers at Raj Public School" class="w-full h-80 object-cover" data-stitch-original-src="500e921ccfa44f92===../../images/hero_campus_students.jpg">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Deep Forest Teal Footer (Exact Match to Homepage) -->
+  <footer class="bg-primary text-on-primary border-t border-on-primary/15 pt-section-lg pb-gutter-xl">
+    <div class="max-w-[1200px] mx-auto px-gutter-lg">
+      <div class="grid grid-cols-12 gap-gutter-xl pb-section-sm">
+        <div class="col-span-4 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-10 h-10 rounded-full bg-accent text-on-accent flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3L4 7v5c0 5.25 3.4 9.74 8 11 4.6-1.26 8-5.75 8-11V7l-8-4z"></path>
+                <path d="M9 12l2 2 4-4"></path>
+              </svg>
+            </div>
+            <span class="font-headline text-title-lg text-on-primary" data-design-text-token="title-lg">Raj Public School</span>
+          </div>
+          <p class="font-body text-body-sm text-on-primary-container max-w-xs" data-design-text-token="body-sm">
+            Inspiring young minds through quality education, strong values, and holistic student development.
+          </p>
+        </div>
+
+        <div class="col-span-2 flex flex-col gap-gutter-sm">
+          <h3 class="font-headline text-title-md text-on-primary mb-gutter-xs" data-design-text-token="title-md">School</h3>
+          <a href="index.html" class="font-body text-body-sm text-on-primary-container hover:text-accent" data-design-text-token="body-sm">Home</a>
+          <a href="about.html" class="font-body text-body-sm text-on-primary-container hover:text-accent" data-design-text-token="body-sm">About Us</a>
+          <a href="teachers.html" class="font-body text-body-sm text-on-primary-container hover:text-accent" data-design-text-token="body-sm">Teachers</a>
+          <a href="events.html" class="font-body text-body-sm text-on-primary-container hover:text-accent" data-design-text-token="body-sm">Events</a>
+        </div>
+
+        <div class="col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-headline text-title-md text-on-primary mb-gutter-xs" data-design-text-token="title-md">Admissions</h3>
+          <a href="admission.html" class="font-body text-body-sm text-on-primary-container hover:text-accent" data-design-text-token="body-sm">Admission</a>
+          <a href="contact.html" class="font-body text-body-sm text-accent" data-design-text-token="body-sm">Contact</a>
+          <a href="https://wa.me/919876543210?text=Hello%20Raj%20Public%20School%2C%20I%20would%20like%20to%20enquire%20about%20admissions." target="_blank" rel="noopener noreferrer" class="font-body text-body-sm text-accent hover:underline" data-design-text-token="body-sm">WhatsApp Enquiry</a>
+        </div>
+
+        <div class="col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-headline text-title-md text-on-primary mb-gutter-xs" data-design-text-token="title-md">Contact Info</h3>
+          <p class="font-body text-body-sm text-on-primary-container" data-design-text-token="body-sm">Campus Road, Sector 14, City — Pin Code (Address Placeholder)</p>
+          <p class="font-body text-body-sm text-on-primary-container tabular-nums" data-design-text-token="body-sm">+91 98765 43210</p>
+          <a href="mailto:admissions@rajpublicschool.edu.in" class="font-body text-body-sm text-on-primary-container hover:text-accent" data-design-text-token="body-sm">admissions@rajpublicschool.edu.in</a>
+          <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+            <a href="#facebook" aria-label="Facebook" class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center hover:bg-accent hover:text-on-accent transition-colors duration-state-change">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"></path></svg>
+            </a>
+            <a href="#instagram" aria-label="Instagram" class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center hover:bg-accent hover:text-on-accent transition-colors duration-state-change">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"></path></svg>
+            </a>
+            <a href="#youtube" aria-label="YouTube" class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center hover:bg-accent hover:text-on-accent transition-colors duration-state-change">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.58 7.19c-.23-.86-.91-1.54-1.77-1.77C18.25 5 12 5 12 5s-6.25 0-7.81.42c-.86.23-1.54.91-1.77 1.77C2 8.75 2 12 2 12s0 3.25.42 4.81c.23.86.91 1.54 1.77 1.77C5.75 19 12 19 12 19s6.25 0 7.81-.42c.86-.23 1.54-.91 1.77-1.77C22 15.25 22 12 22 12s0-3.25-.42-4.81zM10 15V9l5.2 3-5.2 3z"></path></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="border-t border-on-primary/15 pt-gutter-lg flex items-center justify-between">
+        <p class="font-body text-body-sm text-on-primary-container" data-design-text-token="body-sm">© 2026 Raj Public School (RPS). All rights reserved.</p>
+        <p class="font-body text-body-sm text-on-primary-container" data-design-text-token="body-sm">Education • Excellence • Values</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var OFFICIAL_WHATSAPP_NUMBER = '919876543210';
+
+      var form = document.getElementById('contact-form');
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var nameVal = (document.getElementById('full-name').value || '').trim();
+          var mobileVal = (document.getElementById('contact-number').value || '').replace(/\D/g, '');
+          var typeVal = document.getElementById('enquiry-type').value;
+          var msgVal = (document.getElementById('your-message').value || '').trim();
+          var consentEl = document.getElementById('consent-checkbox');
+          var statusEl = document.getElementById('whatsapp-status');
+
+          var valid = true;
+          document.getElementById('err-name').classList.toggle('hidden', !!nameVal);
+          if (!nameVal) valid = false;
+
+          var mobileOk = mobileVal.length >= 10;
+          document.getElementById('err-mobile').classList.toggle('hidden', mobileOk);
+          if (!mobileOk) valid = false;
+
+          document.getElementById('err-type').classList.toggle('hidden', !!typeVal);
+          if (!typeVal) valid = false;
+
+          document.getElementById('err-msg').classList.toggle('hidden', !!msgVal);
+          if (!msgVal) valid = false;
+
+          document.getElementById('err-consent').classList.toggle('hidden', consentEl.checked);
+          if (!consentEl.checked) valid = false;
+
+          if (!valid) return;
+
+          var message =
+            'Hello Raj Public School,\n' +
+            'I would like to contact your school regarding an enquiry.\n\n' +
+            'CONTACT ENQUIRY\n' +
+            'Name: ' + nameVal + '\n' +
+            'Contact Number: ' + mobileVal + '\n' +
+            'Enquiry Type: ' + typeVal + '\n' +
+            'Message: ' + msgVal + '\n\n' +
+            'Thank you.';
+
+          var url = 'https://wa.me/' + OFFICIAL_WHATSAPP_NUMBER + '?text=' + encodeURIComponent(message);
+          statusEl.classList.remove('hidden');
+          window.open(url, '_blank', 'noopener,noreferrer');
+        });
+      }
+
+      var triggers = document.querySelectorAll('.faq-trigger');
+      triggers.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var item = btn.closest('.faq-item');
+          var panel = item.querySelector('.faq-panel');
+          var icon = item.querySelector('.faq-icon');
+          var isOpen = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+          panel.classList.toggle('hidden', isOpen);
+          icon.textContent = isOpen ? 'add' : 'remove';
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

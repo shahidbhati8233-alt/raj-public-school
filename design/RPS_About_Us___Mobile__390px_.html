@@ -1,0 +1,509 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us — RPS | Raj Public School (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="eaf060b851ece29c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-forest-teal': '#092F30',
+        'fresh-lime-green': '#ADF078',
+        'warm-cream': '#F5F5EB',
+        'dark-teal': '#102D2B',
+        'primary': '#092F30',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#113637',
+        'on-primary-container': '#C5E9EA',
+        'accent': '#ADF078',
+        'on-accent': '#092F30',
+        'accent-soft': '#CFFFA7',
+        'surface': '#FFFFFF',
+        'on-surface': '#102D2B',
+        'surface-warm': '#F5F5EB',
+        'on-surface-warm': '#102D2B',
+        'surface-container-low': '#F1F1E7',
+        'surface-container': '#E3E3D9',
+        'on-surface-variant': '#414848',
+        'outline': '#717878',
+        'outline-variant': '#C1C8C8',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'headline-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-sm': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+    }
+    .hero-scrim-mobile {
+      background: linear-gradient(180deg, rgba(9, 47, 48, 0.35) 0%, rgba(9, 47, 48, 0.9) 55%, #092F30 100%);
+    }
+    .bento-scrim {
+      background: linear-gradient(180deg, rgba(9, 47, 48, 0) 40%, rgba(9, 47, 48, 0.9) 100%);
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-surface text-on-surface font-body antialiased overflow-x-hidden">
+
+  <!-- Top Announcement Bar -->
+  <div class="bg-accent text-on-accent border-b border-primary/10">
+    <div class="px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <span class="inline-flex items-center gap-gutter-xs font-label text-label-sm" data-design-text-token="label-sm">
+        <span class="material-symbols-outlined text-body-sm" aria-hidden="true">campaign</span>
+        Admissions Open 2027–28
+      </span>
+      <div class="flex items-center gap-gutter-xs">
+        <a href="#facebook" aria-label="Facebook" class="inline-flex items-center justify-center w-6 h-6 rounded-full text-on-accent">
+          <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"></path></svg>
+        </a>
+        <a href="#instagram" aria-label="Instagram" class="inline-flex items-center justify-center w-6 h-6 rounded-full text-on-accent">
+          <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"></path></svg>
+        </a>
+        <a href="#youtube" aria-label="YouTube" class="inline-flex items-center justify-center w-6 h-6 rounded-full text-on-accent">
+          <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.58 7.19c-.23-.86-.91-1.54-1.77-1.77C18.25 5 12 5 12 5s-6.25 0-7.81.42c-.86.23-1.54.91-1.77 1.77C2 8.75 2 12 2 12s0 3.25.42 4.81c.23.86.91 1.54 1.77 1.77C5.75 19 12 19 12 19s6.25 0 7.81-.42c.86-.23 1.54-.91 1.77-1.77C22 15.25 22 12 22 12s0-3.25-.42-4.81zM10 15V9l5.2 3-5.2 3z"></path></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Mobile Header (Shell Parity with Homepage) -->
+  <header class="sticky top-0 z-40 bg-primary text-on-primary border-b border-on-primary/10">
+    <div class="px-gutter-md py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <a href="index.html" class="flex items-center gap-gutter-sm">
+        <div class="w-9 h-9 rounded-full bg-accent text-on-accent flex items-center justify-center shrink-0" aria-hidden="true">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3L4 7v5c0 5.25 3.4 9.74 8 11 4.6-1.26 8-5.75 8-11V7l-8-4z"></path>
+            <path d="M9 12l2 2 4-4"></path>
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-label-lg text-on-primary leading-none" data-design-text-token="label-lg">Raj Public School</span>
+          <span class="font-label text-label-sm text-accent" data-design-text-token="label-sm">RPS</span>
+        </div>
+      </a>
+
+      <div class="flex items-center gap-gutter-sm">
+        <a href="admission.html" class="inline-flex items-center gap-gutter-xs bg-accent text-on-accent font-label text-label-sm px-gutter-md py-gutter-sm rounded-full">
+          <span data-design-text-token="label-sm">Apply Now</span>
+        </a>
+        <button id="mobile-menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary-container text-on-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-menu" aria-label="Mobile Navigation" class="hidden bg-primary-container border-t border-on-primary/10 px-gutter-md py-gutter-md flex-col gap-gutter-sm">
+      <a href="index.html" class="font-label text-label-lg text-on-primary py-gutter-xs" data-design-text-token="label-lg">Home</a>
+      <a href="about.html" aria-current="page" class="font-label text-label-lg text-accent py-gutter-xs" data-design-text-token="label-lg">About Us</a>
+      <a href="teachers.html" class="font-label text-label-lg text-on-primary py-gutter-xs" data-design-text-token="label-lg">Teachers</a>
+      <a href="events.html" class="font-label text-label-lg text-on-primary py-gutter-xs" data-design-text-token="label-lg">Events</a>
+      <a href="admission.html" class="font-label text-label-lg text-on-primary py-gutter-xs" data-design-text-token="label-lg">Admission</a>
+      <a href="contact.html" class="font-label text-label-lg text-on-primary py-gutter-xs" data-design-text-token="label-lg">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- About Page Hero -->
+    <section class="relative bg-primary text-on-primary overflow-hidden">
+      <div class="relative h-56 w-full">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDRbr7187YTpuBUvHYs85sNawIKaD4W2XR6mzCdc_1VkE1u-oby6OT4eC6q2kbhfNiOhy9k9mgJlo_2LqQNBJDNec5JEfkp_vF4XYdogGkMNsJ9MEGQUn0mmwUrLheVyBWOaAnXUgkC75-EQXL_kwPPCOPW_rcl-9KcNikAP5bdnwy5-r-YBaLsQLGssstLY5wPRsE7QFMFKIvS2a37TCDeInhKW_b1dOPn_1Mz_vxTy_d6W3nn7IazZd8" alt="Raj Public School campus with students and teachers" class="w-full h-full object-cover object-center" data-stitch-original-src="38abba981ad212da===../../images/about_hero_campus.jpg">
+        <div class="absolute inset-0 hero-scrim-mobile"></div>
+      </div>
+
+      <div class="px-gutter-md pb-section-sm -mt-gutter-xl relative flex flex-col items-start gap-gutter-md">
+        <nav aria-label="Breadcrumb" class="inline-flex items-center gap-gutter-xs bg-primary-container border border-on-primary/20 px-gutter-md py-gutter-xs rounded-full">
+          <a href="index.html" class="font-label text-label-sm text-on-primary-container" data-design-text-token="label-sm">Home</a>
+          <span class="font-label text-label-sm text-on-primary-container" aria-hidden="true">/</span>
+          <span class="font-label text-label-sm text-accent" data-design-text-token="label-sm">About Us</span>
+        </nav>
+
+        <h1 class="font-display text-display-lg-mobile text-on-primary text-balance" data-design-text-token="display-lg-mobile">
+          Education with Purpose. <span class="text-accent">Excellence with Values.</span>
+        </h1>
+
+        <p class="font-body text-body-md text-on-primary-container text-pretty" data-design-text-token="body-md">
+          Discover the philosophy, values, and commitment that define Raj Public School.
+        </p>
+      </div>
+    </section>
+
+    <!-- Our School Introduction -->
+    <section class="bg-surface text-on-surface py-section-sm px-gutter-md flex flex-col gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Who We Are</span>
+        <h2 class="font-headline text-headline-lg-mobile text-on-surface text-balance" data-design-text-token="headline-lg-mobile">
+          Creating a foundation for a brighter tomorrow.
+        </h2>
+        <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+          At Raj Public School, education balances structured academic learning, discipline, creativity, confidence, and personal development.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-md">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCwuV16NBJNWhXHpUVSbc3_HB8t9B3UBcIdFDzBkXHVmcLIdvd_gFJgTgVM5pmawO2Ob7WdYldBTncBM9ixmVgIWtaqdqVuxcAOIZ6uk6dnE9WOi22ZHlvG-f9FYKcZZUOQbhTYoP4idgsSFjB5HjqumpPEvMo4bODMavyuPslh-gXUztn4Ejcg7xd76u7VgXg0e-299g_agyYGIZ6_-AsfwWklmD_oXtfi5QARzavDFr0JoQunPfjXe8y4d7Weqw" alt="School campus building" class="w-full h-48 object-cover rounded-lg" data-stitch-original-src="0a5864670d38edea===../../images/about_campus_building.jpg">
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDSEyMI2-krkhpv7pCnBQ91joBv3HLLc3zDMTcd44kYR2JRW1iqXmbnh7SsDDHV4-MIoZD-sIs9IwpQh_dSr1B3a6ORrD6n5Ira6PESgN7nXMGdLV7faK3-BgMGgfIoNG6k54_9ddKqYXeQP8mX36R64RuA1h8nF3qa5l6XHjFD-Lc5TV9nnQfUA_HJkuxtgELom3woL1QiQ1KrQc4XAZxQJnYVe5stENjgLx-B1v4ac9RNr1JIAQu9kkSTPAThfn5w1w" alt="Students learning" class="w-full h-36 object-cover rounded-lg" data-stitch-original-src="bbdb2c79ebfc0d49===../../images/about_classroom_learning.jpg">
+          <div class="bg-accent text-on-accent rounded-lg p-gutter-md flex flex-col justify-between gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">school</span>
+            <span class="font-headline text-label-lg text-on-accent" data-design-text-token="label-lg">Learning Beyond Boundaries.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <div class="bg-surface-warm rounded-lg p-gutter-md flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">check_circle</span>
+          <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Quality Education</span>
+        </div>
+        <div class="bg-surface-warm rounded-lg p-gutter-md flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">check_circle</span>
+          <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Student-Centered Learning</span>
+        </div>
+        <div class="bg-surface-warm rounded-lg p-gutter-md flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">check_circle</span>
+          <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Strong Moral Values</span>
+        </div>
+        <div class="bg-surface-warm rounded-lg p-gutter-md flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">check_circle</span>
+          <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Holistic Development</span>
+        </div>
+      </div>
+
+      <a href="admission.html" class="w-full inline-flex items-center justify-between bg-accent text-on-accent font-label text-label-lg pl-gutter-lg pr-gutter-sm py-gutter-sm rounded-full">
+        <span data-design-text-token="label-lg">Explore Admissions</span>
+        <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary text-on-primary" aria-hidden="true">
+          <span class="material-symbols-outlined text-body-md">keyboard_double_arrow_right</span>
+        </span>
+      </a>
+    </section>
+
+    <!-- Our Vision and Mission -->
+    <section class="bg-surface-warm text-on-surface py-section-sm px-gutter-md flex flex-col gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Purpose &amp; Direction</span>
+        <h2 class="font-headline text-headline-lg-mobile text-on-surface text-balance" data-design-text-token="headline-lg-mobile">
+          Guided by purpose, driven by excellence.
+        </h2>
+      </div>
+
+      <div class="flex flex-col gap-gutter-md">
+        <article class="bg-accent text-on-accent rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="w-11 h-11 rounded-full bg-primary text-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">visibility</span>
+          </div>
+          <h3 class="font-headline text-headline-sm text-on-accent" data-design-text-token="headline-sm">Our Vision</h3>
+          <p class="font-body text-body-md text-on-accent/90" data-design-text-token="body-md">
+            To nurture confident, responsible, knowledgeable, and compassionate individuals who are prepared for the opportunities and challenges of tomorrow.
+          </p>
+        </article>
+
+        <article class="bg-primary text-on-primary rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="w-11 h-11 rounded-full bg-primary-container text-accent flex items-center justify-center">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">flag</span>
+          </div>
+          <h3 class="font-headline text-headline-sm text-on-primary" data-design-text-token="headline-sm">Our Mission</h3>
+          <p class="font-body text-body-md text-on-primary-container" data-design-text-token="body-md">
+            To provide meaningful education through dedicated teaching, innovative learning, strong values, and a supportive environment that encourages every student to grow.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Principal's Message -->
+    <section class="bg-surface text-on-surface py-section-sm px-gutter-md flex flex-col gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">From the Principal&#39;s Desk</span>
+        <h2 class="font-headline text-headline-lg-mobile text-on-surface text-balance" data-design-text-token="headline-lg-mobile">
+          Every child has the potential to achieve greatness.
+        </h2>
+      </div>
+
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrBTNSA2h4xaP5h6PEY7E_0vy7s2r-QWyHJBrJd-3sq1PaAH3Pl0ozZqA9z45YPx9lXdA5MnCUkvmT0GCCV5YB5ZX5z-33VP8h0TsQ7_A7Jda-ISCel8J37IQzZBHRc7dMhewd9Q2ejUziTNuNHheLfK5JLRoDZKbbH2mUuRtUcWhtLgGVwRfCpm4yts_D3uCmis9g8Kzh9eL6V1FKTq9zUlMIUIcatjp5IpMFFqVBjZLwmNr2keTHG30dzV5Q" alt="Principal portrait placeholder" class="w-full h-72 object-cover object-top rounded-lg" data-stitch-original-src="ccca9a1812536f31===../../images/principal_portrait.jpg">
+
+      <div class="bg-accent text-on-accent rounded-lg px-gutter-md py-gutter-sm self-start">
+        <span class="font-headline text-label-lg text-on-accent" data-design-text-token="label-lg">Principal, Raj Public School</span>
+      </div>
+
+      <div class="bg-surface-warm rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+        <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+          At Raj Public School, education is a shared journey between dedicated teachers, curious students, and supportive parents—cultivating discipline, creativity, and confidence.
+        </p>
+        <div class="border-t border-outline-variant/50 pt-gutter-sm flex flex-col gap-gutter-xs">
+          <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Dr. Ananya Deshmukh (Draft Placeholder)</span>
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">[Signature Placeholder • Pending School Approval]</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Core Values -->
+    <section class="bg-surface-warm text-on-surface py-section-sm px-gutter-md flex flex-col gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Our Core Values</span>
+        <h2 class="font-headline text-headline-lg-mobile text-on-surface text-balance" data-design-text-token="headline-lg-mobile">
+          Values that shape every learner.
+        </h2>
+      </div>
+
+      <div class="flex flex-col gap-gutter-md">
+        <article class="bg-surface text-on-surface rounded-lg p-gutter-lg flex flex-col gap-gutter-sm border border-outline-variant/40">
+          <span class="material-symbols-outlined text-headline-sm text-primary" aria-hidden="true">school</span>
+          <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Academic Excellence</h3>
+          <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Encouraging conceptual clarity, curiosity, and steady intellectual growth.</p>
+        </article>
+        <article class="bg-accent text-on-accent rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+          <span class="material-symbols-outlined text-headline-sm text-on-accent" aria-hidden="true">shield</span>
+          <h3 class="font-headline text-title-lg text-on-accent" data-design-text-token="title-lg">Discipline</h3>
+          <p class="font-body text-body-sm text-on-accent/90" data-design-text-token="body-sm">Building self-regulation, punctuality, and focus for lifelong success.</p>
+        </article>
+        <article class="bg-primary text-on-primary rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+          <span class="material-symbols-outlined text-headline-sm text-accent" aria-hidden="true">handshake</span>
+          <h3 class="font-headline text-title-lg text-on-primary" data-design-text-token="title-lg">Integrity</h3>
+          <p class="font-body text-body-sm text-on-primary-container" data-design-text-token="body-sm">Practicing honesty, fairness, and moral courage in daily actions.</p>
+        </article>
+        <article class="bg-surface text-on-surface rounded-lg p-gutter-lg flex flex-col gap-gutter-sm border border-outline-variant/40">
+          <span class="material-symbols-outlined text-headline-sm text-primary" aria-hidden="true">lightbulb</span>
+          <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Creativity</h3>
+          <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Nurturing original thinking, artistic expression, and problem-solving.</p>
+        </article>
+        <article class="bg-accent text-on-accent rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+          <span class="material-symbols-outlined text-headline-sm text-on-accent" aria-hidden="true">favorite</span>
+          <h3 class="font-headline text-title-lg text-on-accent" data-design-text-token="title-lg">Respect</h3>
+          <p class="font-body text-body-sm text-on-accent/90" data-design-text-token="body-sm">Fostering kindness, empathy, and mutual regard for everyone.</p>
+        </article>
+        <article class="bg-primary text-on-primary rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+          <span class="material-symbols-outlined text-headline-sm text-accent" aria-hidden="true">groups</span>
+          <h3 class="font-headline text-title-lg text-on-primary" data-design-text-token="title-lg">Responsibility</h3>
+          <p class="font-body text-body-sm text-on-primary-container" data-design-text-token="body-sm">Inspiring ownership of learning, community, and environment.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Our Learning Environment -->
+    <section class="bg-surface text-on-surface py-section-sm px-gutter-md flex flex-col gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Learning Environment • Placeholders</span>
+        <h2 class="font-headline text-headline-lg-mobile text-on-surface text-balance" data-design-text-token="headline-lg-mobile">
+          More than classrooms. A place to grow.
+        </h2>
+      </div>
+
+      <div class="flex flex-col gap-gutter-md">
+        <div class="relative rounded-lg overflow-hidden h-52">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDSEyMI2-krkhpv7pCnBQ91joBv3HLLc3zDMTcd44kYR2JRW1iqXmbnh7SsDDHV4-MIoZD-sIs9IwpQh_dSr1B3a6ORrD6n5Ira6PESgN7nXMGdLV7faK3-BgMGgfIoNG6k54_9ddKqYXeQP8mX36R64RuA1h8nF3qa5l6XHjFD-Lc5TV9nnQfUA_HJkuxtgELom3woL1QiQ1KrQc4XAZxQJnYVe5stENjgLx-B1v4ac9RNr1JIAQu9kkSTPAThfn5w1w" alt="Classroom learning" class="w-full h-full object-cover" data-stitch-original-src="bbdb2c79ebfc0d49===../../images/about_classroom_learning.jpg">
+          <div class="absolute inset-0 bento-scrim"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-gutter-md">
+            <h3 class="font-headline text-title-lg text-on-primary" data-design-text-token="title-lg">Classroom Learning</h3>
+          </div>
+        </div>
+        <div class="relative rounded-lg overflow-hidden h-44">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA8CwtK5msljP_BUWMdzAM-_t-mQcyILiesBsp2fcpe_ooGt3oRqxn6X2V3VutbX4b696KaQRlmoe1TcwTBLR9KRDC4_RUeQvAghP7Z1SeTAL_RZ2n7REkzvNWAdMPjL767s7Q9haVO3iiBa11Om85okhE_hKbTMLuMKj1FJxK4izBgGpWe7Ewtuf_qlvjYnk2w0LMLGR1PWbr6haVAYlCZ-_HSYQnVa-jX1OVAORBa38bfHSZ1PbKOOA" alt="Sports and physical activities" class="w-full h-full object-cover" data-stitch-original-src="7cb41561874a9016===../../images/facility_sports.jpg">
+          <div class="absolute inset-0 bento-scrim"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-gutter-md">
+            <h3 class="font-headline text-title-lg text-on-primary" data-design-text-token="title-lg">Sports &amp; Physical Activities</h3>
+          </div>
+        </div>
+        <div class="relative rounded-lg overflow-hidden h-44">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAgqqgeQH6jpDHNZjAapWwvSmEwmo7kP-Zsxk-OEBpfJjmH8R0pPtZ3H_a4166LJnlOVXZRaaxwnWhOBtt464WYPO7RME-Pzibofjruj57SHx_7EVGYLCkWjOkCupBv0hAPqor6xUkgApr3ovrhpV7lgktAPROz62Zk2u_F63-_Ls_0N-SsEa73eRBAlOl3gEo5EXoh18bsS9PmDLRv83iKgNPAZu_Wgi1ZescZ8v9Qj5OpwZ4RRCsax2Y" alt="Computer education" class="w-full h-full object-cover" data-stitch-original-src="2b5749ec25c2ef7f===../../images/facility_computer.jpg">
+          <div class="absolute inset-0 bento-scrim"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-gutter-md">
+            <h3 class="font-headline text-title-lg text-on-primary" data-design-text-token="title-lg">Computer Education</h3>
+          </div>
+        </div>
+        <div class="relative rounded-lg overflow-hidden h-44">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAuskgbgL31r1hZ-mvk4xpF-HMHL2Qc1v-du1XvYxU69cGLC3F_KXPLo695iezVuACqEebtWa_3iZ7ih7FNuXzsdT5diKk_eLljE538E_M_WXgnEP7P5UzQRumkn58mwuulSw7c-lVz_w4HgXIv-ZAw_V32eVQ0beUAkTZQyNrZR7nNPX_8yzYP7av8PpTxH-_W_icpNolOWvvcUVj60AkHGoFzo-KCt4yBAv7AdN-Pp2toMjD6kMC0" alt="Creative and cultural activities" class="w-full h-full object-cover" data-stitch-original-src="328eae45644d0129===../../images/event_cultural.jpg">
+          <div class="absolute inset-0 bento-scrim"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-gutter-md">
+            <h3 class="font-headline text-title-lg text-on-primary" data-design-text-token="title-lg">Creative &amp; Cultural Activities</h3>
+          </div>
+        </div>
+        <div class="relative rounded-lg overflow-hidden h-44">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCN8R4gU-zOK_9_HG1_1bOnUZR34M_RPL6ja2RR9qCtLgz9yCFh50tzpbJF2QZlisUmUylmTA_V13wcXub85LR8k2GrLvrRsGcBQli1-NwwlbwvhtFl7oBUXpwthCudwVJPUSQ5xJq4DtWAiu1WzOfDCOmzk8_pQaHv-GisLTZLN3nTKR3w1YU1Tc3-WY-4UxjQ4J_bt6NOKMrRHVjp8omWCgPodjOGPAyzD4SwjPjqkkVgS-d0_01J" alt="Collaborative learning" class="w-full h-full object-cover" data-stitch-original-src="66473fdd5414dc10===../../images/about_activity.jpg">
+          <div class="absolute inset-0 bento-scrim"></div>
+          <div class="absolute bottom-0 left-0 right-0 p-gutter-md">
+            <h3 class="font-headline text-title-lg text-on-primary" data-design-text-token="title-lg">Collaborative Learning</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Meet Our Educators -->
+    <section class="bg-surface-warm text-on-surface py-section-sm px-gutter-md flex flex-col gap-gutter-lg">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrBGJcN5d4m4b5rUqid5MGSp2cozIUXqe0XW9fw-PjDpJACOhhQsv7BlmZPkxAjiyvgBd4GzLFW2TG3NzK0TrDqEKD4lfePmsZmbZ8RMzDVTMginGG5A8clywiz9y24Jac0_6jCbamjJWcf1vQDGh78jGSmKTJibmM4dxfai6vEn-k8RR8FJJ7NDUmXsictlTpTifv56UAthhqS_d_rIg7D6xw5nFaPAJIzPTjjojUnUnB_A1eXeTGB6" alt="Raj Public School teachers group placeholder" class="w-full h-52 object-cover rounded-lg" data-stitch-original-src="8f1d654955ba1ae1===../../images/teachers_group.jpg">
+      <div class="flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Our Faculty</span>
+        <h2 class="font-headline text-headline-lg-mobile text-on-surface text-balance" data-design-text-token="headline-lg-mobile">
+          Dedicated educators. Inspired learners.
+        </h2>
+        <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+          Experienced, supportive, and passionate teachers who mentor every student with care and clarity.
+        </p>
+      </div>
+      <a href="teachers.html" class="w-full inline-flex items-center justify-between bg-accent text-on-accent font-label text-label-lg pl-gutter-lg pr-gutter-sm py-gutter-sm rounded-full">
+        <span data-design-text-token="label-lg">Meet Our Teachers</span>
+        <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary text-on-primary" aria-hidden="true">
+          <span class="material-symbols-outlined text-body-md">keyboard_double_arrow_right</span>
+        </span>
+      </a>
+    </section>
+
+    <!-- Admission Call to Action -->
+    <section class="bg-primary text-on-primary py-section-sm px-gutter-md flex flex-col gap-gutter-lg">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrDa4v5yWxoPnw348bK3RUqKrKb98_oYMZxp8AE9lSesYDdZqsTbx7ZAa4qXhlsa68l-GMDhi-TJzc_LXdE6ff_gIGRlbXxZuUbfrMdAVeNP09UzhJvESKRNnoHpFI5lcBK_NZXXklJETof7JCj1hRtCuR81DSZF5MtYTz6dRQzjDpki_bHg6c_FWlu4gT9oHMzxpLL2ftL8Wp2aOXex0BsrZTB4LNQeh0zI6tXSFp-hbnSQKZT26D16vBP9_t9X" alt="Smiling Raj Public School student" class="w-full h-56 object-cover object-top rounded-lg" data-stitch-original-src="c5d762a6b52b1d63===../../images/cta_student_portrait.jpg">
+      <div class="flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-lg-mobile text-on-primary text-balance" data-design-text-token="headline-lg-mobile">
+          Give your child the foundation for a brighter future.
+        </h2>
+        <p class="font-body text-body-md text-on-primary-container text-pretty" data-design-text-token="body-md">
+          Become a part of the Raj Public School community.
+        </p>
+        <div class="flex flex-col gap-gutter-sm">
+          <a href="admission.html" class="w-full inline-flex items-center justify-between bg-accent text-on-accent font-label text-label-lg pl-gutter-lg pr-gutter-sm py-gutter-sm rounded-full">
+            <span data-design-text-token="label-lg">Apply for Admission</span>
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary text-on-primary" aria-hidden="true">
+              <span class="material-symbols-outlined text-body-md">keyboard_double_arrow_right</span>
+            </span>
+          </a>
+          <a href="https://wa.me/919876543210?text=Hello%20Raj%20Public%20School%2C%20I%20would%20like%20to%20enquire%20about%20admissions." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-primary-container text-on-primary border border-on-primary/25 font-label text-label-lg px-gutter-lg py-gutter-md rounded-full">
+            <span class="material-symbols-outlined text-accent text-title-md" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-lg">Enquire on WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Mobile Footer (Exact Match to Homepage) -->
+  <footer class="bg-primary text-on-primary border-t border-on-primary/15 pt-section-sm pb-24 px-gutter-md flex flex-col gap-gutter-xl">
+    <div class="flex flex-col gap-gutter-sm">
+      <span class="font-headline text-title-lg text-on-primary" data-design-text-token="title-lg">Raj Public School</span>
+      <p class="font-body text-body-sm text-on-primary-container" data-design-text-token="body-sm">
+        Inspiring young minds through quality education, strong values, and holistic student development.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-2 gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <h3 class="font-headline text-title-md text-on-primary mb-gutter-xs" data-design-text-token="title-md">School</h3>
+        <a href="index.html" class="font-body text-body-sm text-on-primary-container" data-design-text-token="body-sm">Home</a>
+        <a href="about.html" class="font-body text-body-sm text-accent" data-design-text-token="body-sm">About Us</a>
+        <a href="teachers.html" class="font-body text-body-sm text-on-primary-container" data-design-text-token="body-sm">Teachers</a>
+        <a href="events.html" class="font-body text-body-sm text-on-primary-container" data-design-text-token="body-sm">Events</a>
+      </div>
+      <div class="flex flex-col gap-gutter-xs">
+        <h3 class="font-headline text-title-md text-on-primary mb-gutter-xs" data-design-text-token="title-md">Admissions</h3>
+        <a href="admission.html" class="font-body text-body-sm text-on-primary-container" data-design-text-token="body-sm">Admission</a>
+        <a href="contact.html" class="font-body text-body-sm text-on-primary-container" data-design-text-token="body-sm">Contact</a>
+        <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" class="font-body text-body-sm text-accent" data-design-text-token="body-sm">WhatsApp Enquiry</a>
+      </div>
+    </div>
+
+    <div class="flex flex-col gap-gutter-xs">
+      <h3 class="font-headline text-title-md text-on-primary mb-gutter-xs" data-design-text-token="title-md">Contact Info</h3>
+      <p class="font-body text-body-sm text-on-primary-container" data-design-text-token="body-sm">Campus Road, Sector 14, City — Pin Code (Address Placeholder)</p>
+      <p class="font-body text-body-sm text-on-primary-container tabular-nums" data-design-text-token="body-sm">+91 98765 43210</p>
+      <p class="font-body text-body-sm text-on-primary-container" data-design-text-token="body-sm">admissions@rajpublicschool.edu.in</p>
+    </div>
+
+    <div class="border-t border-on-primary/15 pt-gutter-md">
+      <p class="font-body text-body-sm text-on-primary-container" data-design-text-token="body-sm">© 2026 Raj Public School (RPS). All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Enquiry Button -->
+  <a href="https://wa.me/919876543210?text=Hello%20Raj%20Public%20School%2C%20I%20would%20like%20to%20enquire%20about%20admissions." target="_blank" rel="noopener noreferrer" aria-label="Enquire on WhatsApp" class="fixed bottom-4 right-4 z-50 inline-flex items-center gap-gutter-sm bg-accent text-on-accent font-label text-label-md px-gutter-md py-gutter-sm rounded-full border border-primary/20">
+    <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+    <span data-design-text-token="label-md">WhatsApp</span>
+  </a>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var menu = document.getElementById('mobile-menu');
+      if (toggle && menu) {
+        toggle.addEventListener('click', function () {
+          var isHidden = menu.classList.contains('hidden');
+          if (isHidden) {
+            menu.classList.remove('hidden');
+            menu.classList.add('flex');
+            toggle.setAttribute('aria-expanded', 'true');
+          } else {
+            menu.classList.add('hidden');
+            menu.classList.remove('flex');
+            toggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "Raj Public School (RPS)",
+  "description": "Official web application for Raj Public School — Shaping Minds, Building a Brighter Future.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
