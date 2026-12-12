@@ -2,7 +2,7 @@
 
 The official Raj Public School website, built as a responsive single-page application with six hash-routed sections: Home, About, Teachers, Events, Admission, and Contact.
 
-**Live website:** `https://<github-username>.github.io/raj-public-school/`
+**Live website:** https://shahidbhati8233-alt.github.io/raj-public-school/
 
 ## Technology
 
